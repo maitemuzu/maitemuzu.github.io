@@ -1,0 +1,106 @@
+/* ============ Portfolio Maite Muñoz ============ */
+
+const NOMBRES_CATEGORIA = {
+  uxui: "UX/UI y web",
+  marca: "Marca e identidad",
+  video: "Vídeo y animación",
+  editorial: "Editorial",
+  interactivos: "Interactivos",
+  lab: "Laboratorio"
+};
+
+// Tarjeta de un proyecto
+function crearTarjeta(p, indice, lista) {
+  const cat = p.categoria || "lab";
+  const tarjeta = document.createElement("button");
+  tarjeta.className = "tarjeta";
+  tarjeta.dataset.categoria = cat;
+  tarjeta.setAttribute("aria-label", "Ver proyecto: " + p.titulo);
+
+  let portada;
+  if (p.portada && p.portada.endsWith(".mp4")) {
+    portada = `<video src="${p.portada}" autoplay muted loop playsinline></video>`;
+  } else if (p.portada) {
+    portada = `<img src="${p.portada}" alt="" loading="lazy">`;
+  } else {
+    portada = `<div class="portada-hueco hueco-${cat}"><span>${NOMBRES_CATEGORIA[cat]}</span></div>`;
+  }
+
+  tarjeta.innerHTML = `
+    <div class="tarjeta-portada">${portada}${p.video ? '<span class="tarjeta-play">▶</span>' : ""}</div>
+    <div class="tarjeta-texto">
+      <p class="tarjeta-cat">${NOMBRES_CATEGORIA[cat]}</p>
+      <h3>${p.titulo}</h3>
+      <p>${p.resumen}</p>
+    </div>`;
+  tarjeta.addEventListener("click", () => abrirFicha(lista[indice]));
+  return tarjeta;
+}
+
+function pintar(lista, idContenedor) {
+  const cont = document.getElementById(idContenedor);
+  lista.forEach((p, i) => cont.appendChild(crearTarjeta(p, i, lista)));
+}
+
+pintar(PROYECTOS, "rejilla-proyectos");
+pintar(LABORATORIO, "rejilla-lab");
+
+// Filtros
+document.querySelectorAll(".filtro").forEach(boton => {
+  boton.addEventListener("click", () => {
+    document.querySelectorAll(".filtro").forEach(b => b.classList.remove("activo"));
+    boton.classList.add("activo");
+    const f = boton.dataset.filtro;
+    document.querySelectorAll("#rejilla-proyectos .tarjeta").forEach(t => {
+      t.hidden = !(f === "todos" || t.dataset.categoria === f);
+    });
+  });
+});
+
+// Ficha del proyecto
+const ficha = document.getElementById("ficha");
+
+function abrirFicha(p) {
+  const cat = p.categoria || "lab";
+  const media = document.getElementById("ficha-media");
+  if (p.video) {
+    media.innerHTML = `<iframe src="${p.video}" title="${p.titulo}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+  } else if (p.portada && p.portada.endsWith(".mp4")) {
+    media.innerHTML = `<video src="${p.portada}" controls autoplay muted loop playsinline></video>`;
+  } else if (p.portada) {
+    media.innerHTML = `<img src="${p.portada}" alt="${p.titulo}">`;
+  } else {
+    media.innerHTML = `<div class="portada-hueco hueco-${cat}"><span>Aquí irá la imagen o el vídeo</span></div>`;
+  }
+  document.getElementById("ficha-cat").textContent = NOMBRES_CATEGORIA[cat];
+  document.getElementById("ficha-titulo").textContent = p.titulo;
+  document.getElementById("ficha-desc").textContent = p.descripcion;
+  document.getElementById("ficha-rol").textContent = p.rol;
+  document.getElementById("ficha-herr").textContent = p.herramientas;
+  document.getElementById("ficha-galeria").innerHTML =
+    (p.imagenes || []).map(src => `<img src="${src}" alt="" loading="lazy">`).join("");
+  ficha.showModal();
+}
+
+function cerrarFicha() {
+  ficha.close();
+  document.getElementById("ficha-media").innerHTML = ""; // para el vídeo
+}
+ficha.querySelector(".ficha-cerrar").addEventListener("click", cerrarFicha);
+ficha.addEventListener("click", e => { if (e.target === ficha) cerrarFicha(); });
+ficha.addEventListener("cancel", () => { document.getElementById("ficha-media").innerHTML = ""; });
+
+// Menú móvil
+const menuBtn = document.querySelector(".menu-btn");
+const menu = document.querySelector(".menu");
+menuBtn.addEventListener("click", () => {
+  const abierto = menu.classList.toggle("abierto");
+  menuBtn.setAttribute("aria-expanded", abierto);
+});
+menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+  menu.classList.remove("abierto");
+  menuBtn.setAttribute("aria-expanded", false);
+}));
+
+// Año del pie
+document.getElementById("anio").textContent = new Date().getFullYear();

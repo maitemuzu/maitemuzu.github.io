@@ -1,0 +1,144 @@
+/* =========================================================
+   TUS PROYECTOS
+   Aquí es donde añades, quitas o cambias proyectos.
+   Copia un bloque { ... }, cambia los textos y guarda.
+
+   - categoria: "uxui" | "marca" | "video" | "editorial" | "interactivos"
+   - portada:   ruta de la imagen, p. ej. "img/proyectos/mi-proyecto.jpg"
+                (o un .gif / .mp4 corto en bucle). Si la dejas vacía ("")
+                sale un recuadro de color de ejemplo.
+   - video:     enlace de inserción de Vimeo o YouTube, p. ej.
+                "https://player.vimeo.com/video/123456789"
+                "https://www.youtube-nocookie.com/embed/ABCDEFGHIJK"
+                Déjalo en "" si el proyecto no tiene vídeo.
+   - imagenes:  lista de imágenes extra para la ficha (puede estar vacía).
+   ========================================================= */
+
+const PROYECTOS = [
+  {
+    titulo: "Plataforma educativa digital",
+    categoria: "uxui",
+    resumen: "Diseño de interfaz para una plataforma de contenidos educativos.",
+    descripcion: "Texto de ejemplo: cuenta en 2-3 frases qué era el proyecto, cuál era el reto y qué conseguiste.",
+    rol: "Diseño UX/UI, prototipado y maquetación frontend.",
+    herramientas: "Figma, HTML, CSS, JavaScript",
+    portada: "",
+    video: "",
+    imagenes: []
+  },
+  {
+    titulo: "Rediseño web corporativo",
+    categoria: "uxui",
+    resumen: "Rediseño completo de una web: estructura, usabilidad e imagen.",
+    descripcion: "Texto de ejemplo: qué estaba mal en la web anterior y qué mejoraste.",
+    rol: "Diseño y rediseño web, maquetación.",
+    herramientas: "Figma, WordPress, HTML, CSS",
+    portada: "",
+    video: "",
+    imagenes: []
+  },
+  {
+    titulo: "Identidad visual para marca",
+    categoria: "marca",
+    resumen: "Logotipo, paleta, tipografía y aplicaciones de marca.",
+    descripcion: "Texto de ejemplo: para quién era la marca y qué querías transmitir.",
+    rol: "Diseño de logotipo e identidad visual.",
+    herramientas: "Illustrator, Photoshop",
+    portada: "",
+    video: "",
+    imagenes: []
+  },
+  {
+    titulo: "Vídeo didáctico animado",
+    categoria: "video",
+    resumen: "Animación explicativa para contenidos educativos.",
+    descripcion: "Texto de ejemplo: guion, estilo de animación y para qué se usó.",
+    rol: "Animación, montaje y diseño de personajes.",
+    herramientas: "After Effects, Premiere Pro, Illustrator",
+    portada: "",
+    video: "",
+    imagenes: []
+  },
+  {
+    titulo: "Piezas para redes sociales",
+    categoria: "video",
+    resumen: "Serie de vídeos cortos y animaciones para RR. SS.",
+    descripcion: "Texto de ejemplo: campaña, formatos y resultados.",
+    rol: "Diseño y animación.",
+    herramientas: "After Effects, Photoshop",
+    portada: "",
+    video: "",
+    imagenes: []
+  },
+  {
+    titulo: "Libro de texto",
+    categoria: "editorial",
+    resumen: "Maquetación e ilustración de materiales didácticos.",
+    descripcion: "Texto de ejemplo: curso, número de páginas, retos de maquetación.",
+    rol: "Maquetación, ilustración y artes finales.",
+    herramientas: "InDesign, Illustrator",
+    portada: "",
+    video: "",
+    imagenes: []
+  },
+  {
+    titulo: "Widgets interactivos",
+    categoria: "interactivos",
+    resumen: "Actividades interactivas para alumnado.",
+    descripcion: "Texto de ejemplo: tipos de actividades y cómo funcionan.",
+    rol: "Diseño de interacción y desarrollo frontend.",
+    herramientas: "HTML, CSS, JavaScript, Hype",
+    portada: "",
+    video: "",
+    imagenes: []
+  },
+  {
+    titulo: "Emails responsive",
+    categoria: "uxui",
+    resumen: "Diseño y desarrollo de newsletters adaptables.",
+    descripcion: "Texto de ejemplo: para quién, frecuencia y qué cuidaste.",
+    rol: "Diseño y maquetación de emails.",
+    herramientas: "MJML, Figma",
+    portada: "",
+    video: "",
+    imagenes: []
+  }
+];
+
+/* =========================================================
+   LABORATORIO (pruebas y aprendizaje)
+   Mismo formato, la categoría aquí no hace falta.
+   ========================================================= */
+
+const LABORATORIO = [
+  {
+    titulo: "Primeros pasos en Blender",
+    resumen: "Modelado y render 3D.",
+    descripcion: "Texto de ejemplo: qué querías aprender con esta prueba.",
+    rol: "Modelado, materiales e iluminación.",
+    herramientas: "Blender",
+    portada: "",
+    video: "",
+    imagenes: []
+  },
+  {
+    titulo: "Vídeo con IA",
+    resumen: "Experimentos de vídeo generado con IA.",
+    descripcion: "Texto de ejemplo: idea, herramientas y proceso.",
+    rol: "Dirección visual y edición.",
+    herramientas: "Herramientas de IA generativa",
+    portada: "",
+    video: "",
+    imagenes: []
+  },
+  {
+    titulo: "3D con IA",
+    resumen: "Modelos 3D generados y retocados.",
+    descripcion: "Texto de ejemplo: qué generaste y cómo lo integraste.",
+    rol: "Generación y retoque.",
+    herramientas: "IA generativa, Blender",
+    portada: "",
+    video: "",
+    imagenes: []
+  }
+];

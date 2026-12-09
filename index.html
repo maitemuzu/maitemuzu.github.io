@@ -1,5 +1,134 @@
 <!DOCTYPE html>
 <html lang="es">
-<head><meta charset="UTF-8"><title>Maite Muñoz</title></head>
-<body><h1>Portfolio de Maite Muñoz – Próximamente</h1></body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maite Muñoz · Diseñadora gráfica y digital</title>
+  <meta name="description" content="Portfolio de Maite Muñoz Asurmendi, diseñadora gráfica y digital en Pamplona: UX/UI, web, marca, vídeo, animación y editorial.">
+  <meta property="og:title" content="Maite Muñoz · Diseñadora gráfica y digital">
+  <meta property="og:description" content="UX/UI · Web · Marca · Vídeo y animación · Editorial">
+  <meta property="og:image" content="img/maite.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ========== CABECERA ========== -->
+  <header class="cabecera">
+    <a href="#inicio" class="logo">maite<span>muñoz</span></a>
+    <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#laboratorio">Laboratorio</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto" class="menu-cta">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== INICIO ========== -->
+    <section id="inicio" class="hero">
+      <div class="hero-texto">
+        <p class="hero-pre">Diseñadora gráfica y digital · Pamplona</p>
+        <h1>Diseño contenidos digitales que se <em>entienden</em>, se <em>usan</em> y se <em>recuerdan</em>.</h1>
+        <p class="hero-sub">Más de 15 años uniendo UX/UI, marca, editorial, vídeo y animación con desarrollo frontend.</p>
+        <div class="hero-botones">
+          <a href="#proyectos" class="btn btn-naranja">Ver proyectos</a>
+          <a href="#contacto" class="btn btn-borde">Hablemos</a>
+        </div>
+      </div>
+
+      <!-- SHOWREEL: cuando lo tengas en Vimeo, sustituye este bloque por el iframe de Vimeo (ver README) -->
+      <div class="hero-reel">
+        <div class="reel-hueco">
+          <span class="play">▶</span>
+          <p>Aquí irá tu showreel</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROYECTOS ========== -->
+    <section id="proyectos" class="seccion">
+      <div class="seccion-cabecera">
+        <h2>Proyectos</h2>
+        <p>Una selección de trabajos de interfaz, marca, vídeo, editorial y contenidos interactivos.</p>
+      </div>
+
+      <div class="filtros" role="group" aria-label="Filtrar proyectos">
+        <button class="filtro activo" data-filtro="todos">Todos</button>
+        <button class="filtro" data-filtro="uxui">UX/UI y web</button>
+        <button class="filtro" data-filtro="marca">Marca e identidad</button>
+        <button class="filtro" data-filtro="video">Vídeo y animación</button>
+        <button class="filtro" data-filtro="editorial">Editorial</button>
+        <button class="filtro" data-filtro="interactivos">Interactivos</button>
+      </div>
+
+      <div class="rejilla" id="rejilla-proyectos"></div>
+    </section>
+
+    <!-- ========== LABORATORIO ========== -->
+    <section id="laboratorio" class="seccion seccion-lab">
+      <div class="seccion-cabecera">
+        <h2>Laboratorio</h2>
+        <p>Pruebas y experimentos mientras aprendo: 3D con Blender, vídeo e imagen generados con IA y motion graphics.</p>
+      </div>
+      <div class="rejilla rejilla-lab" id="rejilla-lab"></div>
+    </section>
+
+    <!-- ========== SOBRE MÍ ========== -->
+    <section id="sobre-mi" class="seccion sobre">
+      <div class="sobre-foto">
+        <img src="img/maite.jpg" alt="Retrato de Maite Muñoz" width="480" height="600" loading="lazy">
+      </div>
+      <div class="sobre-texto">
+        <h2>Sobre mí</h2>
+        <p>Soy Maite, diseñadora gráfica y digital en Pamplona. Desde 2016 diseño productos educativos digitales en Polygon Education: interfaces, contenidos interactivos, materiales editoriales, vídeo y animación.</p>
+        <p>Me gusta el diseño que funciona: que se entiende a la primera, que es agradable de usar y que tiene una identidad clara. Combino el lado visual con el técnico (HTML, CSS, JavaScript) y uso la IA en mi día a día para prototipar y producir con más agilidad.</p>
+        <ul class="etiquetas">
+          <li>UX/UI</li><li>Diseño web</li><li>Marca e identidad</li><li>Editorial</li>
+          <li>Vídeo y animación</li><li>Frontend</li><li>IA aplicada</li>
+        </ul>
+        <a href="CV_Maite_Munoz.pdf" class="btn btn-morado" download>Descargar CV (PDF)</a>
+      </div>
+    </section>
+
+    <!-- ========== CONTACTO ========== -->
+    <section id="contacto" class="contacto">
+      <h2>¿Trabajamos juntas?</h2>
+      <p>Si tienes un proyecto o una vacante en la que encaje, escríbeme.</p>
+      <a href="mailto:munoz.asurmendi@gmail.com" class="contacto-email">munoz.asurmendi@gmail.com</a>
+      <div class="contacto-enlaces">
+        <a href="https://www.linkedin.com/in/maitemunozasurmendi" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="CV_Maite_Munoz.pdf" download>CV</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>© <span id="anio"></span> Maite Muñoz Asurmendi · Diseño y código propios</p>
+  </footer>
+
+  <!-- ========== FICHA DE PROYECTO (ventana) ========== -->
+  <dialog id="ficha" class="ficha" aria-labelledby="ficha-titulo">
+    <button class="ficha-cerrar" aria-label="Cerrar">×</button>
+    <div class="ficha-media" id="ficha-media"></div>
+    <div class="ficha-info">
+      <p class="ficha-cat" id="ficha-cat"></p>
+      <h3 id="ficha-titulo"></h3>
+      <p id="ficha-desc"></p>
+      <dl class="ficha-datos">
+        <dt>Mi papel</dt><dd id="ficha-rol"></dd>
+        <dt>Herramientas</dt><dd id="ficha-herr"></dd>
+      </dl>
+      <div class="ficha-galeria" id="ficha-galeria"></div>
+    </div>
+  </dialog>
+
+  <script src="js/proyectos.js"></script>
+  <script src="js/main.js"></script>
+</body>
 </html>
