@@ -12,6 +12,8 @@
                 "https://www.youtube-nocookie.com/embed/ABCDEFGHIJK"
                 Déjalo en "" si el proyecto no tiene vídeo.
    - imagenes:  lista de imágenes extra para la ficha (puede estar vacía).
+   - soloPaginas: true (opcional) la portada sale solo en la tarjeta y la
+                ficha enseña directamente las imágenes.
    ========================================================= */
 
 const PROYECTOS = [
@@ -71,15 +73,20 @@ const PROYECTOS = [
     imagenes: []
   },
   {
-    titulo: "Libro de texto",
+    titulo: "Guía del profesor · 3.º ESO",
     categoria: "editorial",
-    resumen: "Maquetación e ilustración de materiales didácticos.",
-    descripcion: "Texto de ejemplo: curso, número de páginas, retos de maquetación.",
-    rol: "Maquetación, ilustración y artes finales.",
-    herramientas: "InDesign, Illustrator",
-    portada: "",
+    resumen: "Páginas interiores de un libro guía de Matemáticas.",
+    descripcion: "Libro guía de Matemáticas para el profesorado de 3.º de ESO. Cada página muestra la del libro del alumno junto a las orientaciones para dar la clase, con las respuestas en otro color y etiquetas para cada sección.",
+    rol: "Maquetación editorial.",
+    herramientas: "InDesign",
+    portada: "img/proyectos/guia-3eso/tarjeta.jpg",
+    soloPaginas: true,
     video: "",
-    imagenes: []
+    imagenes: [
+      "img/proyectos/guia-3eso/pagina-1.jpg",
+      "img/proyectos/guia-3eso/pagina-2.jpg",
+      "img/proyectos/guia-3eso/pagina-3.jpg"
+    ]
   },
   {
     titulo: "Widgets interactivos",

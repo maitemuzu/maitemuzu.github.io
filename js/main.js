@@ -65,6 +65,8 @@ function abrirFicha(p) {
   const media = document.getElementById("ficha-media");
   if (p.video) {
     media.innerHTML = `<iframe src="${p.video}" title="${p.titulo}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+  } else if (p.soloPaginas) {
+    media.innerHTML = ""; // la ficha enseña solo las imágenes de la galería
   } else if (p.portada && p.portada.endsWith(".mp4")) {
     media.innerHTML = `<video src="${p.portada}" controls autoplay muted loop playsinline></video>`;
   } else if (p.portada) {
