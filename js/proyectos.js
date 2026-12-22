@@ -73,6 +73,20 @@ const PROYECTOS = [
     imagenes: []
   },
   {
+    titulo: "Cuadernos ComunicARTE · 5.º Primaria",
+    categoria: "editorial",
+    resumen: "Diseño y maquetación de tres cuadernos de Lengua.",
+    descripcion: "Tres cuadernos del alumno de Lengua Castellana y Literatura para 5.º de Primaria: Hablando sin palabras, Periodistas y Actúa. Las tres portadas comparten la misma estructura y dentro cada sesión se organiza con franjas de color, iconos y espacios para escribir.",
+    rol: "Diseño y maquetación editorial.",
+    herramientas: "Illustrator, InDesign",
+    portada: "img/proyectos/cuadernos-comunicarte/tarjeta.jpg",
+    soloPaginas: true,
+    video: "",
+    imagenes: [
+      "img/proyectos/cuadernos-comunicarte/montaje.jpg"
+    ]
+  },
+  {
     titulo: "Guía del profesor · 3.º ESO",
     categoria: "editorial",
     resumen: "Páginas interiores de un libro guía de Matemáticas.",
