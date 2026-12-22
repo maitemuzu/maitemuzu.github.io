@@ -93,11 +93,11 @@ const PROYECTOS = [
     descripcion: "Libro guía de Matemáticas para el profesorado de 3.º de ESO. Cada página muestra la del libro del alumno junto a las orientaciones para dar la clase, con las respuestas en otro color y etiquetas para cada sección.",
     rol: "Maquetación editorial.",
     herramientas: "InDesign",
-    portada: "img/proyectos/guia-3eso/tarjeta.jpg",
+    portada: "img/proyectos/guia-3eso/tarjeta-libro-abierto.jpg",
     soloPaginas: true,
     video: "",
     imagenes: [
-      "img/proyectos/guia-3eso/pagina-1.jpg",
+      "img/proyectos/guia-3eso/libro-abierto.jpg",
       "img/proyectos/guia-3eso/pagina-2.jpg",
       "img/proyectos/guia-3eso/pagina-3.jpg"
     ]
