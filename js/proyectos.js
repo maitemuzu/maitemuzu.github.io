@@ -84,7 +84,7 @@ const PROYECTOS = [
     herramientas: "Illustrator, Photoshop",
     portada: "img/proyectos/plataforma-comunicarte/tarjeta.jpg",
     soloPaginas: true,
-    video: "",
+    video: "https://www.youtube-nocookie.com/embed/9NDybRfpTSg?rel=0",
     imagenes: [
       "img/proyectos/plataforma-comunicarte/principal.jpg"
     ],
