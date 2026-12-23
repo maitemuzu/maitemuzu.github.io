@@ -12,7 +12,7 @@ const NOMBRES_CATEGORIA = {
 // Tarjeta de un proyecto
 function crearTarjeta(p, indice, lista) {
   const cat = p.categoria || "lab";
-  const tarjeta = document.createElement("button");
+  const tarjeta = document.createElement(p.pagina ? "a" : "button");
   tarjeta.className = "tarjeta";
   tarjeta.dataset.categoria = cat;
   tarjeta.setAttribute("aria-label", "Ver proyecto: " + p.titulo);
@@ -33,7 +33,8 @@ function crearTarjeta(p, indice, lista) {
       <h3>${p.titulo}</h3>
       <p>${p.resumen}</p>
     </div>`;
-  tarjeta.addEventListener("click", () => abrirFicha(lista[indice]));
+  if (p.pagina) tarjeta.href = p.pagina; // proyecto con página propia
+  else tarjeta.addEventListener("click", () => abrirFicha(lista[indice]));
   return tarjeta;
 }
 
