@@ -35,11 +35,6 @@
    - emails:    (opcional) cada email en sus dos versiones, una al lado
                 de la otra. Al pulsar una se abre en grande:
                 [{ titulo: "Nombre", escritorio: "ruta.jpg", movil: "ruta.jpg" }]
-   - laminas:   (opcional) láminas de una identidad visual, por grupos y de dos
-                en dos. Con ancha: true ocupa todo el ancho:
-                [{ grupo: "Color", laminas: [
-                  { imagen: "ruta.jpg", titulo: "Paleta", ancha: true }
-                ] }]
    - iconos:    (opcional) iconos o ilustraciones cuadradas, en rejilla:
                 [{ imagen: "ruta.jpg", titulo: "Qué se ve" }]
    - pagina:    (opcional) el proyecto tiene su propia página, p. ej.
@@ -145,47 +140,18 @@ const PROYECTOS = [
     ]
   },
   {
-    titulo: "Identidad visual de Dantzatlas",
+    titulo: "Logotipo de Dantzatlas",
     categoria: "marca",
-    resumen: "Logotipo nuevo y propuesta de identidad visual.",
-    descripcion: "Dantzatlas es el atlas de danzas de Navarra de Ortzadar Euskal Folklore Elkartea. En el nuevo logotipo el nombre pasa a ser una sola palabra y la zapatilla sigue presente, ahora unida con sus cintas a la «a» central, en rojo. A partir de él, esta propuesta de identidad reúne las versiones del logotipo, los colores, la tipografía y un recurso gráfico: el trazo de la cinta. Las aplicaciones son ejemplos propuestos.",
-    rol: "Diseño del logotipo y de la identidad visual.",
+    resumen: "Rediseño del logotipo: el antiguo y el nuevo.",
+    descripcion: "Dantzatlas es el atlas de danzas de Navarra de Ortzadar Euskal Folklore Elkartea. En el nuevo logotipo el nombre pasa a ser una sola palabra y la zapatilla sigue presente, ahora unida con sus cintas a la «a» central, en rojo.",
+    rol: "Diseño del nuevo logotipo.",
     herramientas: "Illustrator",
-    portada: "img/proyectos/identidad-dantzatlas/tarjeta.jpg",
+    portada: "img/proyectos/logo-dantzatlas/tarjeta.jpg",
     soloPaginas: true,
     video: "",
-    imagenes: [
-      "img/proyectos/identidad-dantzatlas/principal.jpg"
-    ],
+    imagenes: [],
     comparaciones: [
-      { titulo: "Logotipo", antes: "img/proyectos/identidad-dantzatlas/logo-antes.jpg", despues: "img/proyectos/identidad-dantzatlas/logo-despues.jpg" }
-    ],
-    laminas: [
-      { grupo: "Versiones", laminas: [
-        { imagen: "img/proyectos/identidad-dantzatlas/version-color.jpg", titulo: "Principal, en color" },
-        { imagen: "img/proyectos/identidad-dantzatlas/version-blanco.jpg", titulo: "En blanco, sobre rojo" },
-        { imagen: "img/proyectos/identidad-dantzatlas/version-negro.jpg", titulo: "A una tinta" },
-        { imagen: "img/proyectos/identidad-dantzatlas/simbolo.jpg", titulo: "Símbolo" }
-      ] },
-      { grupo: "Espacio y tamaño", laminas: [
-        { imagen: "img/proyectos/identidad-dantzatlas/respeto.jpg", titulo: "Espacio libre alrededor: la altura de la «O» de Ortzadar" },
-        { imagen: "img/proyectos/identidad-dantzatlas/minimo.jpg", titulo: "Tamaño mínimo: 140 px o 35 mm de ancho" }
-      ] },
-      { grupo: "Color", laminas: [
-        { imagen: "img/proyectos/identidad-dantzatlas/colores.jpg", titulo: "Rojo #C62828, gris #666666, negro #1D1D1B y gris claro #F6F6F6", ancha: true }
-      ] },
-      { grupo: "Tipografía", laminas: [
-        { imagen: "img/proyectos/identidad-dantzatlas/poppins.jpg", titulo: "Poppins, para títulos, menús y botones" },
-        { imagen: "img/proyectos/identidad-dantzatlas/roboto.jpg", titulo: "Roboto, para textos y datos" }
-      ] },
-      { grupo: "Recurso gráfico", laminas: [
-        { imagen: "img/proyectos/identidad-dantzatlas/cinta.jpg", titulo: "La cinta del logotipo, ampliada y cortada", ancha: true }
-      ] },
-      { grupo: "Aplicaciones propuestas", laminas: [
-        { imagen: "img/proyectos/identidad-dantzatlas/cartel.jpg", titulo: "Carteles", ancha: true },
-        { imagen: "img/proyectos/identidad-dantzatlas/tarjeta-visita.jpg", titulo: "Tarjeta" },
-        { imagen: "img/proyectos/identidad-dantzatlas/perfil.jpg", titulo: "Perfil en redes" }
-      ] }
+      { titulo: "Logotipo", antes: "img/proyectos/logo-dantzatlas/logo-antes.jpg", despues: "img/proyectos/logo-dantzatlas/logo-despues.jpg" }
     ]
   },
   {
