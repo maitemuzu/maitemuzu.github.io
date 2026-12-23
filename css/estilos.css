@@ -217,6 +217,17 @@ h1, h2, h3 { line-height: 1.2; color: var(--morado); }
 .ficha-media iframe, .ficha-media video, .ficha-media img, .ficha-media .portada-hueco {
   width: 100%; aspect-ratio: 16 / 9; border: 0; object-fit: cover;
 }
+/* Varios vídeos: se colocan en fila y bajan de línea si no caben */
+.ficha-videos {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 1.25rem;
+  padding: 4.5rem 2.25rem 2rem; background: var(--gris);
+}
+.ficha-videos figure { width: 260px; max-width: 100%; }
+.ficha-videos .video-horizontal { width: 100%; }
+.ficha-videos iframe, .ficha-videos .portada-hueco { aspect-ratio: 9 / 16; }
+.ficha-videos .video-cuadrado > :first-child { aspect-ratio: 1; }
+.ficha-videos .video-horizontal > :first-child { aspect-ratio: 16 / 9; }
+.ficha-videos figcaption { margin-top: .6rem; font-size: .9rem; font-weight: 500; color: var(--morado); }
 .ficha-info { padding: 2rem 2.25rem 2.5rem; }
 .ficha-cat { font-size: .8rem; font-weight: 600; color: var(--naranja); text-transform: uppercase; letter-spacing: .06em; }
 .ficha h3 { font-size: 1.7rem; font-weight: 600; margin: .3rem 0 1rem; }

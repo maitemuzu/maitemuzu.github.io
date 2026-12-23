@@ -27,7 +27,7 @@ function crearTarjeta(p, indice, lista) {
   }
 
   tarjeta.innerHTML = `
-    <div class="tarjeta-portada">${portada}${p.video ? '<span class="tarjeta-play">▶</span>' : ""}</div>
+    <div class="tarjeta-portada">${portada}${p.video || (p.videos || []).length ? '<span class="tarjeta-play">▶</span>' : ""}</div>
     <div class="tarjeta-texto">
       <p class="tarjeta-cat">${NOMBRES_CATEGORIA[cat]}</p>
       <h3>${p.titulo}</h3>
@@ -57,13 +57,27 @@ document.querySelectorAll(".filtro").forEach(boton => {
   });
 });
 
+// Varios vídeos en una misma ficha (redes sociales)
+function crearVideos(p) {
+  const videos = p.videos.map((v, i) => {
+    const nombre = v.titulo || "Vídeo " + (i + 1);
+    const marco = v.url
+      ? `<iframe src="${v.url}" title="${p.titulo}: ${nombre}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`
+      : `<div class="portada-hueco hueco-video"><span>Aquí irá el vídeo</span></div>`;
+    return `<figure class="video-${v.formato || "vertical"}">${marco}${v.titulo ? `<figcaption>${v.titulo}</figcaption>` : ""}</figure>`;
+  });
+  return `<div class="ficha-videos">${videos.join("")}</div>`;
+}
+
 // Ficha del proyecto
 const ficha = document.getElementById("ficha");
 
 function abrirFicha(p) {
   const cat = p.categoria || "lab";
   const media = document.getElementById("ficha-media");
-  if (p.video) {
+  if ((p.videos || []).length) {
+    media.innerHTML = crearVideos(p);
+  } else if (p.video) {
     media.innerHTML = `<iframe src="${p.video}" title="${p.titulo}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
   } else if (p.soloPaginas) {
     media.innerHTML = ""; // la ficha enseña solo las imágenes de la galería
