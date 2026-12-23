@@ -71,12 +71,19 @@ const PROYECTOS = [
   {
     titulo: "Piezas para redes sociales",
     categoria: "video",
-    resumen: "Serie de vídeos cortos y animaciones para RR. SS.",
-    descripcion: "Texto de ejemplo: campaña, formatos y resultados.",
-    rol: "Diseño y animación.",
-    herramientas: "After Effects, Photoshop",
-    portada: "",
+    resumen: "Vídeos para Instagram y YouTube de Polygon Education.",
+    descripcion: "Vídeos para las redes sociales de Polygon Education, en vertical para Instagram y en horizontal para YouTube. Uno cuenta la llegada de El universo de Clin a un aula de Infantil, dos explican paso a paso la suma y la resta con Matemáticas Método Singapur y otro presenta ComunicARTE, el proyecto de Lengua y Literatura.",
+    rol: "Por confirmar",
+    herramientas: "Por confirmar",
+    portada: "img/proyectos/redes-sociales/tarjeta.jpg",
     video: "",
+    videos: [
+      { url: "https://www.instagram.com/p/DfWf7IXDOmo/embed/", formato: "instagram", titulo: "Recibimiento de Clin" },
+      { url: "https://www.instagram.com/p/DgHbBbpH4ES/embed/", formato: "instagram", titulo: "Método Singapur: la suma" },
+      { url: "https://www.instagram.com/p/DhCpUFNgZRy/embed/", formato: "instagram", titulo: "Método Singapur: la resta" },
+      { url: "https://www.youtube-nocookie.com/embed/duWNBthPJgY", formato: "horizontal", titulo: "ComunicARTE, Lengua y Literatura" },
+      { url: "https://www.youtube-nocookie.com/embed/s42E1DYjrS4", formato: "horizontal", titulo: "Polygon Education" }
+    ],
     imagenes: []
   },
   {
