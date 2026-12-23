@@ -3,7 +3,8 @@
    Aquí es donde añades, quitas o cambias proyectos.
    Copia un bloque { ... }, cambia los textos y guarda.
 
-   - categoria: "uxui" | "marca" | "video" | "editorial" | "interactivos"
+   - categoria: "uxui" | "marca" | "video" | "editorial"
+                | "ilustracion" | "interactivos"
    - portada:   ruta de la imagen, p. ej. "img/proyectos/mi-proyecto.jpg"
                 (o un .gif / .mp4 corto en bucle). Si la dejas vacía ("")
                 sale un recuadro de color de ejemplo.
@@ -39,6 +40,8 @@
                 [{ grupo: "Color", laminas: [
                   { imagen: "ruta.jpg", titulo: "Paleta", ancha: true }
                 ] }]
+   - iconos:    (opcional) iconos o ilustraciones cuadradas, en rejilla:
+                [{ imagen: "ruta.jpg", titulo: "Qué se ve" }]
    - pagina:    (opcional) el proyecto tiene su propia página, p. ej.
                 "proyectos/dantzatlas.html". La tarjeta lleva directamente
                 a ella y no hacen falta descripcion, rol ni herramientas.
@@ -224,6 +227,26 @@ const PROYECTOS = [
     video: "",
     imagenes: [
       "img/proyectos/guia-3eso/libro-abierto.jpg"
+    ]
+  },
+  {
+    titulo: "Iconos de ComunicARTE",
+    categoria: "ilustracion",
+    resumen: "Animales ilustrados para los proyectos de Lengua.",
+    descripcion: "Selección de iconos ilustrados para ComunicARTE, los proyectos de Lengua y Literatura de Polygon Education. Cada animal lleva algo que le da carácter: una cámara, un megáfono, una corona, un rotulador o un sombrero. Los fondos rojos o claros y el símbolo de puntos los unen como serie.",
+    rol: "Diseño e ilustración de los iconos.",
+    herramientas: "Illustrator, Photoshop",
+    portada: "img/proyectos/iconos-comunicarte/tarjeta.jpg",
+    soloPaginas: true,
+    video: "",
+    imagenes: [],
+    iconos: [
+      { imagen: "img/proyectos/iconos-comunicarte/perro-camara.jpg", titulo: "Perro con gafas de sol y cámara de fotos" },
+      { imagen: "img/proyectos/iconos-comunicarte/guacamayo.jpg", titulo: "Guacamayo con megáfono" },
+      { imagen: "img/proyectos/iconos-comunicarte/toro.jpg", titulo: "Toro con corona" },
+      { imagen: "img/proyectos/iconos-comunicarte/cacatua.jpg", titulo: "Cacatúa negra con rotulador" },
+      { imagen: "img/proyectos/iconos-comunicarte/camaleon-luna.jpg", titulo: "Camaleón con cámara mirando a la luna" },
+      { imagen: "img/proyectos/iconos-comunicarte/loro-telon.jpg", titulo: "Loro con sombrero junto a un telón" }
     ]
   },
   {
