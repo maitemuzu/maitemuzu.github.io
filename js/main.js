@@ -108,14 +108,6 @@ function crearEmails(lista) {
     </section>`).join("");
 }
 
-// Láminas de una identidad visual, por grupos
-function crearLaminas(grupos) {
-  const lamina = l =>
-    `<figure${l.ancha ? ' class="ancha"' : ""}><img src="${l.imagen}" alt="" loading="lazy"><figcaption>${l.titulo}</figcaption></figure>`;
-  return grupos.map(g =>
-    `<section class="laminas"><h4>${g.grupo}</h4><div class="laminas-rejilla">${g.laminas.map(lamina).join("")}</div></section>`).join("");
-}
-
 // Iconos o ilustraciones cuadradas, en rejilla
 function crearIconos(lista) {
   return `<div class="iconos">${lista.map(i => `<img src="${i.imagen}" alt="${i.titulo}" loading="lazy">`).join("")}</div>`;
@@ -151,7 +143,6 @@ function abrirFicha(p) {
     + crearComparaciones(p.comparaciones || [])
     + crearCapturas(p.capturas || [])
     + crearEmails(p.emails || [])
-    + crearLaminas(p.laminas || [])
     + ((p.pantallas || []).length ? crearPantallas(p.pantallas) : "");
   ficha.showModal();
 }
