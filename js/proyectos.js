@@ -167,14 +167,15 @@ const PROYECTOS = [
     titulo: "Guía del profesor · 3.º ESO",
     categoria: "editorial",
     resumen: "Páginas interiores de un libro guía de Matemáticas.",
-    descripcion: "Libro guía de Matemáticas para el profesorado de 3.º de ESO. En la imagen, una doble página de la unidad de ecuaciones, con etiquetas de color para cada sección, recuadros de apoyo y gráficas.",
+    descripcion: "Libro guía de Matemáticas para el profesorado de 3.º de ESO. En las imágenes, dos dobles páginas, una de ecuaciones y otra de giros, con etiquetas de color para cada sección, recuadros de apoyo y gráficas.",
     rol: "Maquetación editorial.",
     herramientas: "InDesign",
     portada: "img/proyectos/guia-3eso/tarjeta-libro-abierto.jpg",
     soloPaginas: true,
     video: "",
     imagenes: [
-      "img/proyectos/guia-3eso/libro-abierto.jpg"
+      "img/proyectos/guia-3eso/libro-abierto.jpg",
+      "img/proyectos/guia-3eso/libro-abierto-giros.jpg"
     ]
   },
   {
