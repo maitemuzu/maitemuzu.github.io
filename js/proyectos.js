@@ -235,7 +235,7 @@ const PROYECTOS = [
     herramientas: "HTML, CSS, JavaScript",
     portada: "img/proyectos/widgets/tarjeta.jpg",
     soloPaginas: true,
-    video: "",
+    video: "https://www.youtube-nocookie.com/embed/eMb_rsFJtFk?rel=0",
     imagenes: [],
     capturas: [
       { grupo: "Widgets", pantallas: [
