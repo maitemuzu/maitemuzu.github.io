@@ -252,13 +252,24 @@ const PROYECTOS = [
   {
     titulo: "Widgets interactivos",
     categoria: "interactivos",
-    resumen: "Actividades interactivas para alumnado.",
-    descripcion: "Texto de ejemplo: tipos de actividades y cómo funcionan.",
-    rol: "Diseño de interacción y desarrollo frontend.",
-    herramientas: "HTML, CSS, JavaScript, Hype",
-    portada: "",
-    video: "",
-    imagenes: []
+    resumen: "Actividades digitales en HTML, CSS y JavaScript.",
+    descripcion: "Widgets de Lengua y Literatura de Polygon Education. El alumnado escribe y guarda sus respuestas, dibuja en una pizarra, añade filas, arrastra y clasifica ideas o avanza por pasos. Todos comparten cabecera, botones, tipografía e ilustraciones, y cada tipo de actividad se reconoce por su color.",
+    rol: "Diseño y maquetación de los widgets.",
+    herramientas: "HTML, CSS, JavaScript",
+    portada: "img/proyectos/widgets/tarjeta.jpg",
+    soloPaginas: true,
+    video: "https://www.youtube-nocookie.com/embed/eMb_rsFJtFk?rel=0",
+    imagenes: [],
+    capturas: [
+      { grupo: "Widgets", pantallas: [
+        { imagen: "img/proyectos/widgets/pizarra.jpg", titulo: "Pizarra para dibujar un esquema" },
+        { imagen: "img/proyectos/widgets/clasificar.jpg", titulo: "Arrastrar y clasificar" },
+        { imagen: "img/proyectos/widgets/se-descubro-aprendo.jpg", titulo: "Sé, descubro, aprendo" },
+        { imagen: "img/proyectos/widgets/comprension-lectora.jpg", titulo: "Comprensión lectora" },
+        { imagen: "img/proyectos/widgets/biblioteca-nacional.jpg", titulo: "La Biblioteca Nacional" },
+        { imagen: "img/proyectos/widgets/puerta-de-alcala.jpg", titulo: "La Puerta de Alcalá" }
+      ] }
+    ]
   },
   {
     titulo: "Emails responsive",
