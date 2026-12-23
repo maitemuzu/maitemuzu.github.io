@@ -31,6 +31,11 @@
                 [{ grupo: "Pantallas", pantallas: [
                   { imagen: "ruta.jpg", titulo: "Inicio", ancha: true }
                 ] }]
+   - laminas:   (opcional) láminas de una identidad visual, por grupos y de dos
+                en dos. Con ancha: true ocupa todo el ancho:
+                [{ grupo: "Color", laminas: [
+                  { imagen: "ruta.jpg", titulo: "Paleta", ancha: true }
+                ] }]
    ========================================================= */
 
 const PROYECTOS = [
@@ -88,15 +93,48 @@ const PROYECTOS = [
     ]
   },
   {
-    titulo: "Identidad visual para marca",
+    titulo: "Identidad visual de Dantzatlas",
     categoria: "marca",
-    resumen: "Logotipo, paleta, tipografía y aplicaciones de marca.",
-    descripcion: "Texto de ejemplo: para quién era la marca y qué querías transmitir.",
-    rol: "Diseño de logotipo e identidad visual.",
-    herramientas: "Illustrator, Photoshop",
-    portada: "",
+    resumen: "Logotipo nuevo y propuesta de identidad visual.",
+    descripcion: "Dantzatlas es el atlas de danzas de Navarra de Ortzadar Euskal Folklore Elkartea. En el nuevo logotipo el nombre pasa a ser una sola palabra y la zapatilla sigue presente, ahora unida con sus cintas a la «a» central, en rojo. A partir de él, esta propuesta de identidad reúne las versiones del logotipo, los colores, la tipografía y un recurso gráfico: el trazo de la cinta. Las aplicaciones son ejemplos propuestos.",
+    rol: "Diseño del logotipo y de la identidad visual.",
+    herramientas: "Illustrator",
+    portada: "img/proyectos/identidad-dantzatlas/tarjeta.jpg",
+    soloPaginas: true,
     video: "",
-    imagenes: []
+    imagenes: [
+      "img/proyectos/identidad-dantzatlas/principal.jpg"
+    ],
+    comparaciones: [
+      { titulo: "Logotipo", antes: "img/proyectos/identidad-dantzatlas/logo-antes.jpg", despues: "img/proyectos/identidad-dantzatlas/logo-despues.jpg" }
+    ],
+    laminas: [
+      { grupo: "Versiones", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/version-color.jpg", titulo: "Principal, en color" },
+        { imagen: "img/proyectos/identidad-dantzatlas/version-blanco.jpg", titulo: "En blanco, sobre rojo" },
+        { imagen: "img/proyectos/identidad-dantzatlas/version-negro.jpg", titulo: "A una tinta" },
+        { imagen: "img/proyectos/identidad-dantzatlas/simbolo.jpg", titulo: "Símbolo" }
+      ] },
+      { grupo: "Espacio y tamaño", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/respeto.jpg", titulo: "Espacio libre alrededor: la altura de la «O» de Ortzadar" },
+        { imagen: "img/proyectos/identidad-dantzatlas/minimo.jpg", titulo: "Tamaño mínimo: 140 px o 35 mm de ancho" }
+      ] },
+      { grupo: "Color", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/colores.jpg", titulo: "Rojo #C62828, gris #666666, negro #1D1D1B y gris claro #F6F6F6", ancha: true }
+      ] },
+      { grupo: "Tipografía", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/poppins.jpg", titulo: "Poppins, para títulos, menús y botones" },
+        { imagen: "img/proyectos/identidad-dantzatlas/roboto.jpg", titulo: "Roboto, para textos y datos" }
+      ] },
+      { grupo: "Recurso gráfico", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/cinta.jpg", titulo: "La cinta del logotipo, ampliada y cortada", ancha: true }
+      ] },
+      { grupo: "Aplicaciones propuestas", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/cartel.jpg", titulo: "Carteles", ancha: true },
+        { imagen: "img/proyectos/identidad-dantzatlas/tarjeta-visita.jpg", titulo: "Tarjeta" },
+        { imagen: "img/proyectos/identidad-dantzatlas/perfil.jpg", titulo: "Perfil en redes" }
+      ] }
+    ]
   },
   {
     titulo: "Equipo Casiopea · Lengua de Primaria",
