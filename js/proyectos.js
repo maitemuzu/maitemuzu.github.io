@@ -43,7 +43,7 @@ const PROYECTOS = [
     herramientas: "Illustrator, Photoshop, Hype",
     portada: "img/proyectos/plataforma-casiopea/tarjeta.jpg",
     soloPaginas: true,
-    video: "",
+    video: "https://www.youtube-nocookie.com/embed/tEs3gD9p2v4?rel=0",
     imagenes: [
       "img/proyectos/plataforma-casiopea/principal.jpg"
     ],
