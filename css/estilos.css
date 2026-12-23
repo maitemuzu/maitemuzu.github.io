@@ -259,6 +259,11 @@ h1, h2, h3 { line-height: 1.2; color: var(--morado); }
 .email a { display: block; border: 1px solid #DDD6E5; border-top: 10px solid var(--morado); }
 .email a:hover, .email a:focus-visible { border-color: var(--naranja); }
 .email img { display: block; }
+/* Láminas de una identidad visual */
+.laminas { margin-top: 1.5rem; }
+.laminas-rejilla { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 1.25rem; }
+.laminas .ancha { grid-column: 1 / -1; }
+.laminas figcaption { margin-top: .5rem; font-size: .85rem; font-weight: 500; color: var(--morado); }
 /* Pantallas de móvil */
 .pantallas-fila { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; align-items: start; padding: 1.5rem; background: var(--gris); }
 .pantallas figcaption { margin-top: .5rem; font-size: .85rem; font-weight: 500; color: var(--morado); }
@@ -279,9 +284,9 @@ h1, h2, h3 { line-height: 1.2; color: var(--morado); }
   .rejilla { grid-template-columns: 1fr; }
   .hero-reel::before { inset: -10px 10px 10px -10px; }
   .sobre-foto::after { inset: 14px -14px -14px 14px; }
-  .comparacion-lados, .capturas-rejilla { grid-template-columns: 1fr; }
   .email-versiones { grid-template-columns: 1fr; padding: 1rem; }
   .email-versiones figure:last-child { width: 100%; max-width: 320px; margin: 0 auto; }
+  .comparacion-lados, .capturas-rejilla, .laminas-rejilla { grid-template-columns: 1fr; }
   .pantallas-fila { grid-template-columns: 1fr 1fr; padding: 1rem; gap: 1rem; }
 }
 
