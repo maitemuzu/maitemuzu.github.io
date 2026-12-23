@@ -77,17 +77,17 @@ const PROYECTOS = [
     titulo: "Booktrailers de ComunicARTE",
     categoria: "video",
     resumen: "Vídeos cortos que presentan los proyectos de Lengua.",
-    descripcion: "Cinco booktrailers de los proyectos de Lengua y Literatura ComunicARTE, de Polygon Education. Cada uno tiene su propio estilo: viñetas para el cómic, pergamino para los juglares, pizarra para contar historias, ondas de sonido para la radio y escenarios de cuento para la lectura.",
+    descripcion: "Cinco booktrailers de los proyectos de Lengua y Literatura ComunicARTE, de Polygon Education. Cada uno tiene su propio estilo: escenarios de cuento para la lectura, viñetas para el cómic, pizarra para contar historias, ondas de sonido para la radio y pergamino para los juglares.",
     rol: "Realización audiovisual: diseño, composición, ilustración, grabación, montaje y selección musical.",
     herramientas: "After Effects, Illustrator, Photoshop",
     portada: "img/proyectos/booktrailers-comunicarte/tarjeta.jpg",
     video: "",
     videos: [
+      { url: "https://www.youtube-nocookie.com/embed/dq7Y6rXqabw", formato: "horizontal", titulo: "La lectura, ese gran placer..." },
       { url: "https://www.youtube-nocookie.com/embed/p8v6JqsWf78", formato: "horizontal", titulo: "¡Vamos a crear un cómic!" },
-      { url: "https://www.youtube-nocookie.com/embed/Whd2L04R0ag", formato: "horizontal", titulo: "¡¡¡Juglares modernos!!!" },
       { url: "https://www.youtube-nocookie.com/embed/dVoLjC9oGuM", formato: "horizontal", titulo: "¿Te lo imaginas? Entonces, ¡cuéntalo!" },
       { url: "https://www.youtube-nocookie.com/embed/QRVKlDxcRAw", formato: "horizontal", titulo: "¡Súbete a la radio!" },
-      { url: "https://www.youtube-nocookie.com/embed/dq7Y6rXqabw", formato: "horizontal", titulo: "La lectura, ese gran placer..." }
+      { url: "https://www.youtube-nocookie.com/embed/Whd2L04R0ag", formato: "horizontal", titulo: "¡¡¡Juglares modernos!!!" }
     ],
     imagenes: []
   },
