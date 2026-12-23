@@ -223,7 +223,7 @@ h1, h2, h3 { line-height: 1.2; color: var(--morado); }
   padding: 4.5rem 2.25rem 2rem; background: var(--gris);
 }
 .ficha-videos figure { width: 260px; max-width: 100%; }
-.ficha-videos .video-horizontal { width: 100%; }
+.ficha-videos .video-horizontal { width: 434px; }
 .ficha-videos iframe, .ficha-videos .portada-hueco { aspect-ratio: 9 / 16; }
 .ficha-videos .video-cuadrado > :first-child { aspect-ratio: 1; }
 .ficha-videos .video-horizontal > :first-child { aspect-ratio: 16 / 9; }
