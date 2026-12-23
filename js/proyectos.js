@@ -31,6 +31,14 @@
                 [{ grupo: "Pantallas", pantallas: [
                   { imagen: "ruta.jpg", titulo: "Inicio", ancha: true }
                 ] }]
+   - emails:    (opcional) cada email en sus dos versiones, una al lado
+                de la otra. Al pulsar una se abre en grande:
+                [{ titulo: "Nombre", escritorio: "ruta.jpg", movil: "ruta.jpg" }]
+   - laminas:   (opcional) láminas de una identidad visual, por grupos y de dos
+                en dos. Con ancha: true ocupa todo el ancho:
+                [{ grupo: "Color", laminas: [
+                  { imagen: "ruta.jpg", titulo: "Paleta", ancha: true }
+                ] }]
    - pagina:    (opcional) el proyecto tiene su propia página, p. ej.
                 "proyectos/dantzatlas.html". La tarjeta lleva directamente
                 a ella y no hacen falta descripcion, rol ni herramientas.
@@ -72,15 +80,72 @@ const PROYECTOS = [
     pagina: "proyectos/dantzatlas.html"
   },
   {
-    titulo: "Identidad visual para marca",
-    categoria: "marca",
-    resumen: "Logotipo, paleta, tipografía y aplicaciones de marca.",
-    descripcion: "Texto de ejemplo: para quién era la marca y qué querías transmitir.",
-    rol: "Diseño de logotipo e identidad visual.",
-    herramientas: "Illustrator, Photoshop",
-    portada: "",
+    titulo: "El agua en la comarca de Pamplona",
+    categoria: "interactivos",
+    resumen: "Rediseño del mapa interactivo de la red de abastecimiento.",
+    descripcion: "Rediseño del mapa interactivo de la red de abastecimiento de agua para la Mancomunidad de la Comarca de Pamplona, instalado en el depósito de aguas de Mendillorri. Se puede consultar en euskera y en castellano. Una parte muestra los datos generales y las tres fuentes de agua, cada una con su color. La otra permite elegir una localidad y ver en el mapa por dónde le llega el agua.",
+    rol: "Rediseño del mapa y de las pantallas.",
+    herramientas: "Illustrator",
+    portada: "img/proyectos/mapa-agua/tarjeta.jpg",
+    soloPaginas: true,
     video: "",
-    imagenes: []
+    // Las fotos de la instalación en Mendillorri irán en esta lista, debajo del montaje
+    imagenes: [
+      "img/proyectos/mapa-agua/montaje.jpg"
+    ],
+    capturas: [
+      { grupo: "Pantallas", pantallas: [
+        { imagen: "img/proyectos/mapa-agua/red.jpg", titulo: "Red de abastecimiento", ancha: true },
+        { imagen: "img/proyectos/mapa-agua/inicio.jpg", titulo: "Inicio y elección de idioma" },
+        { imagen: "img/proyectos/mapa-agua/fuentes.jpg", titulo: "Las tres fuentes de agua" },
+        { imagen: "img/proyectos/mapa-agua/recorrido.jpg", titulo: "Detalle: recorrido del agua hasta Cordovilla" },
+        { imagen: "img/proyectos/mapa-agua/barrios.jpg", titulo: "Detalle: barrios de Pamplona" }
+      ] }
+    ]
+  },
+  {
+    titulo: "Identidad visual de Dantzatlas",
+    categoria: "marca",
+    resumen: "Logotipo nuevo y propuesta de identidad visual.",
+    descripcion: "Dantzatlas es el atlas de danzas de Navarra de Ortzadar Euskal Folklore Elkartea. En el nuevo logotipo el nombre pasa a ser una sola palabra y la zapatilla sigue presente, ahora unida con sus cintas a la «a» central, en rojo. A partir de él, esta propuesta de identidad reúne las versiones del logotipo, los colores, la tipografía y un recurso gráfico: el trazo de la cinta. Las aplicaciones son ejemplos propuestos.",
+    rol: "Diseño del logotipo y de la identidad visual.",
+    herramientas: "Illustrator",
+    portada: "img/proyectos/identidad-dantzatlas/tarjeta.jpg",
+    soloPaginas: true,
+    video: "",
+    imagenes: [
+      "img/proyectos/identidad-dantzatlas/principal.jpg"
+    ],
+    comparaciones: [
+      { titulo: "Logotipo", antes: "img/proyectos/identidad-dantzatlas/logo-antes.jpg", despues: "img/proyectos/identidad-dantzatlas/logo-despues.jpg" }
+    ],
+    laminas: [
+      { grupo: "Versiones", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/version-color.jpg", titulo: "Principal, en color" },
+        { imagen: "img/proyectos/identidad-dantzatlas/version-blanco.jpg", titulo: "En blanco, sobre rojo" },
+        { imagen: "img/proyectos/identidad-dantzatlas/version-negro.jpg", titulo: "A una tinta" },
+        { imagen: "img/proyectos/identidad-dantzatlas/simbolo.jpg", titulo: "Símbolo" }
+      ] },
+      { grupo: "Espacio y tamaño", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/respeto.jpg", titulo: "Espacio libre alrededor: la altura de la «O» de Ortzadar" },
+        { imagen: "img/proyectos/identidad-dantzatlas/minimo.jpg", titulo: "Tamaño mínimo: 140 px o 35 mm de ancho" }
+      ] },
+      { grupo: "Color", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/colores.jpg", titulo: "Rojo #C62828, gris #666666, negro #1D1D1B y gris claro #F6F6F6", ancha: true }
+      ] },
+      { grupo: "Tipografía", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/poppins.jpg", titulo: "Poppins, para títulos, menús y botones" },
+        { imagen: "img/proyectos/identidad-dantzatlas/roboto.jpg", titulo: "Roboto, para textos y datos" }
+      ] },
+      { grupo: "Recurso gráfico", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/cinta.jpg", titulo: "La cinta del logotipo, ampliada y cortada", ancha: true }
+      ] },
+      { grupo: "Aplicaciones propuestas", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/cartel.jpg", titulo: "Carteles", ancha: true },
+        { imagen: "img/proyectos/identidad-dantzatlas/tarjeta-visita.jpg", titulo: "Tarjeta" },
+        { imagen: "img/proyectos/identidad-dantzatlas/perfil.jpg", titulo: "Perfil en redes" }
+      ] }
+    ]
   },
   {
     titulo: "Equipo Casiopea · Lengua de Primaria",
@@ -186,13 +251,22 @@ const PROYECTOS = [
   {
     titulo: "Emails responsive",
     categoria: "uxui",
-    resumen: "Diseño y desarrollo de newsletters adaptables.",
-    descripcion: "Texto de ejemplo: para quién, frecuencia y qué cuidaste.",
-    rol: "Diseño y maquetación de emails.",
-    herramientas: "MJML, Figma",
-    portada: "",
+    resumen: "Emails que se adaptan al ordenador y al móvil.",
+    descripcion: "Emails de Polygon Education para centros educativos: uno presenta la editorial y otro anuncia una formación para docentes de Infantil. En el móvil, el texto y las imágenes se ajustan al ancho de la pantalla y las columnas pasan a leerse una debajo de otra.",
+    rol: "Diseño y maquetación.",
+    herramientas: "MJML",
+    portada: "img/proyectos/emails-responsive/tarjeta.jpg",
+    soloPaginas: true,
     video: "",
-    imagenes: []
+    imagenes: [],
+    emails: [
+      { titulo: "Presentación de la editorial",
+        escritorio: "img/proyectos/emails-responsive/presentacion-escritorio.jpg",
+        movil: "img/proyectos/emails-responsive/presentacion-movil.jpg" },
+      { titulo: "Formación en Método Singapur para Infantil",
+        escritorio: "img/proyectos/emails-responsive/infantil-escritorio.jpg",
+        movil: "img/proyectos/emails-responsive/infantil-movil.jpg" }
+    ]
   }
 ];
 
