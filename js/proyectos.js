@@ -17,6 +17,7 @@
                     formato: "vertical", titulo: "Nombre del vídeo" }
                 ]
                 formato: "vertical" (9:16) | "cuadrado" (1:1) | "horizontal" (16:9)
+                         | "instagram" (enlace: https://www.instagram.com/p/CODIGO/embed/)
    - imagenes:  lista de imágenes extra para la ficha (puede estar vacía).
    - soloPaginas: true (opcional) la portada sale solo en la tarjeta y la
                 ficha enseña directamente las imágenes.
