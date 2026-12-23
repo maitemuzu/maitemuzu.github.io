@@ -1,4 +1,5 @@
-/* ==================================================   TUS PROYECTOS
+/* =========================================================
+   TUS PROYECTOS
    Aquí es donde añades, quitas o cambias proyectos.
    Copia un bloque { ... }, cambia los textos y guarda.
 
@@ -234,7 +235,8 @@ const PROYECTOS = [
   }
 ];
 
-/* ==================================================   LABORATORIO (pruebas y aprendizaje)
+/* =========================================================
+   LABORATORIO (pruebas y aprendizaje)
    Mismo formato, la categoría aquí no hace falta.
    ========================================================= */
 
