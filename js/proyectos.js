@@ -62,7 +62,7 @@ const PROYECTOS = [
     categoria: "video",
     resumen: "Vídeos animados que presentan proyectos de Lengua.",
     descripcion: "Tres vídeos animados de Polygon Education para 1.º, 2.º y 3.º de Primaria. Los personajes del Equipo Casiopea plantean un reto y presentan un tipo de texto: las notas, los carteles y la entrevista.",
-    rol: "Por confirmar",
+    rol: "Realización audiovisual: diseño, composición, ilustración, grabación, montaje y música.",
     herramientas: "Por confirmar",
     portada: "img/proyectos/equipo-casiopea/tarjeta.jpg",
     video: "",
