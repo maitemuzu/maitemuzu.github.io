@@ -64,9 +64,9 @@ const PROYECTOS = [
   {
     titulo: "Plataforma ComunicARTE",
     categoria: "uxui",
-    resumen: "Diseño y composición de los proyectos y de los widgets.",
+    resumen: "Diseño de los proyectos, los iconos y los widgets.",
     descripcion: "ComunicARTE es la plataforma de Polygon Education para trabajar la Lengua Castellana y la Literatura en Primaria y ESO. Cada proyecto tiene su propio estilo, con una pantalla para el alumno y otra para el profesor. Desde la pantalla de cada sesión, unos iconos de color llevan a los widgets: actividades interactivas para escribir, escuchar, jugar o reflexionar sobre lo aprendido.",
-    rol: "Diseño y composición de los proyectos, tanto de la pantalla del alumno como de la del profesor, y diseño de los widgets.",
+    rol: "Diseño y composición de los proyectos, tanto de la pantalla del alumno como de la del profesor, y diseño de los iconos y los widgets.",
     herramientas: "Illustrator, Photoshop",
     portada: "img/proyectos/plataforma-comunicarte/tarjeta.jpg",
     soloPaginas: true,
