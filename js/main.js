@@ -87,6 +87,14 @@ function crearPantallas(lista) {
   return `<section class="pantallas"><h4>Versión móvil</h4><div class="pantallas-fila">${pantallas.join("")}</div></section>`;
 }
 
+// Pantallas de ordenador, por grupos (se abren en grande al pulsarlas)
+function crearCapturas(grupos) {
+  const captura = c =>
+    `<figure${c.ancha ? ' class="ancha"' : ""}><a href="${c.imagen}" target="_blank" rel="noopener"><img src="${c.imagen}" alt="Pantalla: ${c.titulo}" loading="lazy"></a><figcaption>${c.titulo}</figcaption></figure>`;
+  return grupos.map(g =>
+    `<section class="capturas"><h4>${g.grupo}</h4><div class="capturas-rejilla">${g.pantallas.map(captura).join("")}</div></section>`).join("");
+}
+
 // Ficha del proyecto
 const ficha = document.getElementById("ficha");
 
@@ -114,6 +122,7 @@ function abrirFicha(p) {
   document.getElementById("ficha-galeria").innerHTML =
     (p.imagenes || []).map(src => `<img src="${src}" alt="" loading="lazy">`).join("")
     + crearComparaciones(p.comparaciones || [])
+    + crearCapturas(p.capturas || [])
     + ((p.pantallas || []).length ? crearPantallas(p.pantallas) : "");
   ficha.showModal();
 }

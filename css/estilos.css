@@ -245,6 +245,13 @@ h1, h2, h3 { line-height: 1.2; color: var(--morado); }
 .comparacion figcaption { padding: .4em .9em; font-size: .85rem; font-weight: 600; color: var(--blanco); background: var(--morado-claro); }
 .comparacion .lado-despues figcaption { color: var(--morado); background: var(--naranja); }
 .comparacion img { border: 1px solid #DDD6E5; border-top: 0; }
+/* Pantallas de ordenador */
+.capturas { margin-top: 1.5rem; }
+.capturas-rejilla { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 1.25rem; }
+.capturas .ancha { grid-column: 1 / -1; }
+.capturas a { display: block; border: 1px solid #DDD6E5; border-top: 10px solid var(--morado); }
+.capturas a:hover, .capturas a:focus-visible { border-color: var(--naranja); }
+.capturas figcaption { margin-top: .5rem; font-size: .85rem; font-weight: 500; color: var(--morado); }
 /* Pantallas de móvil */
 .pantallas-fila { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; align-items: start; padding: 1.5rem; background: var(--gris); }
 .pantallas figcaption { margin-top: .5rem; font-size: .85rem; font-weight: 500; color: var(--morado); }
@@ -265,7 +272,7 @@ h1, h2, h3 { line-height: 1.2; color: var(--morado); }
   .rejilla { grid-template-columns: 1fr; }
   .hero-reel::before { inset: -10px 10px 10px -10px; }
   .sobre-foto::after { inset: 14px -14px -14px 14px; }
-  .comparacion-lados { grid-template-columns: 1fr; }
+  .comparacion-lados, .capturas-rejilla { grid-template-columns: 1fr; }
   .pantallas-fila { grid-template-columns: 1fr 1fr; padding: 1rem; gap: 1rem; }
 }
 
