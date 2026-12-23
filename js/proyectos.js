@@ -31,6 +31,9 @@
                 [{ grupo: "Pantallas", pantallas: [
                   { imagen: "ruta.jpg", titulo: "Inicio", ancha: true }
                 ] }]
+   - emails:    (opcional) cada email en sus dos versiones, una al lado
+                de la otra. Al pulsar una se abre en grande:
+                [{ titulo: "Nombre", escritorio: "ruta.jpg", movil: "ruta.jpg" }]
    - pagina:    (opcional) el proyecto tiene su propia página, p. ej.
                 "proyectos/dantzatlas.html". La tarjeta lleva directamente
                 a ella y no hacen falta descripcion, rol ni herramientas.
@@ -175,13 +178,22 @@ const PROYECTOS = [
   {
     titulo: "Emails responsive",
     categoria: "uxui",
-    resumen: "Diseño y desarrollo de newsletters adaptables.",
-    descripcion: "Texto de ejemplo: para quién, frecuencia y qué cuidaste.",
-    rol: "Diseño y maquetación de emails.",
-    herramientas: "MJML, Figma",
-    portada: "",
+    resumen: "Emails que se adaptan al ordenador y al móvil.",
+    descripcion: "Emails de Polygon Education para centros educativos: uno presenta la editorial y otro anuncia una formación para docentes de Infantil. En el móvil, el texto y las imágenes se ajustan al ancho de la pantalla y las columnas pasan a leerse una debajo de otra.",
+    rol: "Por confirmar",
+    herramientas: "Por confirmar",
+    portada: "img/proyectos/emails-responsive/tarjeta.jpg",
+    soloPaginas: true,
     video: "",
-    imagenes: []
+    imagenes: [],
+    emails: [
+      { titulo: "Presentación de la editorial",
+        escritorio: "img/proyectos/emails-responsive/presentacion-escritorio.jpg",
+        movil: "img/proyectos/emails-responsive/presentacion-movil.jpg" },
+      { titulo: "Formación en Método Singapur para Infantil",
+        escritorio: "img/proyectos/emails-responsive/infantil-escritorio.jpg",
+        movil: "img/proyectos/emails-responsive/infantil-movil.jpg" }
+    ]
   }
 ];
 

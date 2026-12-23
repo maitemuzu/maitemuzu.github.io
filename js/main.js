@@ -96,6 +96,17 @@ function crearCapturas(grupos) {
     `<section class="capturas"><h4>${g.grupo}</h4><div class="capturas-rejilla">${g.pantallas.map(captura).join("")}</div></section>`).join("");
 }
 
+// Emails: versión de ordenador y de móvil, una al lado de la otra
+function crearEmails(lista) {
+  const version = (src, nombre, titulo) =>
+    `<figure><figcaption>${nombre}</figcaption><a href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${titulo}: versión de ${nombre.toLowerCase()}" loading="lazy"></a></figure>`;
+  return lista.map(e => `
+    <section class="email">
+      <h4>${e.titulo}</h4>
+      <div class="email-versiones">${version(e.escritorio, "Ordenador", e.titulo)}${version(e.movil, "Móvil", e.titulo)}</div>
+    </section>`).join("");
+}
+
 // Ficha del proyecto
 const ficha = document.getElementById("ficha");
 
@@ -124,6 +135,7 @@ function abrirFicha(p) {
     (p.imagenes || []).map(src => `<img src="${src}" alt="" loading="lazy">`).join("")
     + crearComparaciones(p.comparaciones || [])
     + crearCapturas(p.capturas || [])
+    + crearEmails(p.emails || [])
     + ((p.pantallas || []).length ? crearPantallas(p.pantallas) : "");
   ficha.showModal();
 }
