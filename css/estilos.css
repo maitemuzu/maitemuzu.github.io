@@ -228,7 +228,7 @@ h1, h2, h3 { line-height: 1.2; color: var(--morado); }
 .ficha-videos .video-cuadrado > :first-child { aspect-ratio: 1; }
 .ficha-videos .video-horizontal > :first-child { aspect-ratio: 16 / 9; }
 /* Publicación de Instagram: vídeo 4:5 más la cabecera y los botones de Instagram */
-.ficha-videos .video-instagram { width: 340px; container-type: inline-size; }
+.ficha-videos .video-instagram { width: 282px; container-type: inline-size; }
 .ficha-videos .video-instagram > :first-child { aspect-ratio: auto; height: calc(125cqw + 208px); background: var(--blanco); }
 .ficha-videos figcaption { margin-top: .6rem; font-size: .9rem; font-weight: 500; color: var(--morado); }
 .ficha-info { padding: 2rem 2.25rem 2.5rem; }
