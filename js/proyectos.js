@@ -71,6 +71,44 @@ const PROYECTOS = [
     ]
   },
   {
+    titulo: "Plataforma ComunicARTE",
+    categoria: "uxui",
+    resumen: "Diseño de los proyectos, los iconos y los widgets.",
+    descripcion: "ComunicARTE es la plataforma de Polygon Education para trabajar la Lengua Castellana y la Literatura en Primaria y ESO. Cada proyecto tiene su propio estilo, con una pantalla para el alumno y otra para el profesor. Desde la pantalla de cada sesión, unos iconos de color llevan a los widgets: actividades interactivas para escribir, escuchar, jugar o reflexionar sobre lo aprendido.",
+    rol: "Diseño y composición de los proyectos, tanto de la pantalla del alumno como de la del profesor, y diseño de los iconos y los widgets.",
+    herramientas: "Illustrator, Photoshop",
+    portada: "img/proyectos/plataforma-comunicarte/tarjeta.jpg",
+    soloPaginas: true,
+    video: "https://www.youtube-nocookie.com/embed/9NDybRfpTSg?rel=0",
+    imagenes: [
+      "img/proyectos/plataforma-comunicarte/principal.jpg"
+    ],
+    capturas: [
+      { grupo: "Menú principal", pantallas: [
+        { imagen: "img/proyectos/plataforma-comunicarte/menu.jpg", titulo: "Proyectos por curso", ancha: true }
+      ] },
+      { grupo: "Proyecto «A rienda suelta», 2.º ESO", pantallas: [
+        { imagen: "img/proyectos/plataforma-comunicarte/alumno-mariposa.jpg", titulo: "Pantalla del alumno: sesión «Largos instantes»", ancha: true },
+        { imagen: "img/proyectos/plataforma-comunicarte/portada.jpg", titulo: "Portada del proyecto" },
+        { imagen: "img/proyectos/plataforma-comunicarte/presentacion.jpg", titulo: "Presentación del proyecto" },
+        { imagen: "img/proyectos/plataforma-comunicarte/actividades.jpg", titulo: "Pantalla del alumno: menú de actividades" },
+        { imagen: "img/proyectos/plataforma-comunicarte/profesor.jpg", titulo: "Pantalla del profesor" }
+      ] },
+      { grupo: "Proyecto «Negro sobre blanco», 1.º ESO", pantallas: [
+        { imagen: "img/proyectos/plataforma-comunicarte/alumno-lupa.jpg", titulo: "Pantalla del alumno: sesión «Mirándolo bien...»" },
+        { imagen: "img/proyectos/plataforma-comunicarte/alumno-telefono.jpg", titulo: "Pantalla del alumno: sesión «Te lo puedo decir más alto, pero no más claro»" }
+      ] },
+      { grupo: "Widgets", pantallas: [
+        { imagen: "img/proyectos/plataforma-comunicarte/ortografia.jpg", titulo: "Repasando la ortografía" },
+        { imagen: "img/proyectos/plataforma-comunicarte/palabras.jpg", titulo: "Las palabras: ¡exprésate!" },
+        { imagen: "img/proyectos/plataforma-comunicarte/modalidades.jpg", titulo: "Modalidades oracionales" },
+        { imagen: "img/proyectos/plataforma-comunicarte/csi.jpg", titulo: "Color, símbolo, imagen" },
+        { imagen: "img/proyectos/plataforma-comunicarte/diario.jpg", titulo: "Diario de aprendizaje" },
+        { imagen: "img/proyectos/plataforma-comunicarte/titulares.jpg", titulo: "Titulares" }
+      ] }
+    ]
+  },
+  {
     titulo: "Atlas de Danzas de Navarra",
     categoria: "uxui",
     resumen: "Rediseño de la web, en escritorio y móvil, y nuevo logotipo.",
