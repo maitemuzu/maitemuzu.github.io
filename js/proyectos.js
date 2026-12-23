@@ -62,8 +62,8 @@ const PROYECTOS = [
     categoria: "video",
     resumen: "Vídeos animados que presentan proyectos de Lengua.",
     descripcion: "Tres vídeos animados de Polygon Education para 1.º, 2.º y 3.º de Primaria. Los personajes del Equipo Casiopea plantean un reto y presentan un tipo de texto: las notas, los carteles y la entrevista.",
-    rol: "Realización audiovisual: diseño, composición, ilustración, grabación, montaje y música.",
-    herramientas: "Por confirmar",
+    rol: "Realización audiovisual: diseño, composición, ilustración, grabación, montaje y selección musical.",
+    herramientas: "After Effects, Illustrator, Photoshop",
     portada: "img/proyectos/equipo-casiopea/tarjeta.jpg",
     video: "",
     videos: [
@@ -74,13 +74,13 @@ const PROYECTOS = [
     imagenes: []
   },
   {
-    titulo: "Tráilers de ComunicARTE",
+    titulo: "Booktrailers de ComunicARTE",
     categoria: "video",
     resumen: "Vídeos cortos que presentan los proyectos de Lengua.",
-    descripcion: "Cuatro tráilers de los proyectos de Lengua y Literatura ComunicARTE, de Polygon Education. Cada uno tiene su propio estilo: viñetas para el cómic, pergamino para los juglares, pizarra para contar historias y ondas de sonido para la radio.",
-    rol: "Edición y montaje.",
-    herramientas: "Por confirmar",
-    portada: "img/proyectos/trailers-comunicarte/tarjeta.jpg",
+    descripcion: "Cuatro booktrailers de los proyectos de Lengua y Literatura ComunicARTE, de Polygon Education. Cada uno tiene su propio estilo: viñetas para el cómic, pergamino para los juglares, pizarra para contar historias y ondas de sonido para la radio.",
+    rol: "Realización audiovisual: diseño, composición, ilustración, grabación, montaje y selección musical.",
+    herramientas: "After Effects, Illustrator, Photoshop",
+    portada: "img/proyectos/booktrailers-comunicarte/tarjeta.jpg",
     video: "",
     videos: [
       { url: "https://www.youtube-nocookie.com/embed/p8v6JqsWf78", formato: "horizontal", titulo: "¡Vamos a crear un cómic!" },
