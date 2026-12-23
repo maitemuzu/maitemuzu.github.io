@@ -5,6 +5,7 @@ const NOMBRES_CATEGORIA = {
   marca: "Marca e identidad",
   video: "Vídeo y animación",
   editorial: "Editorial",
+  ilustracion: "Ilustración",
   interactivos: "Interactivos",
   lab: "Laboratorio"
 };
@@ -115,6 +116,11 @@ function crearLaminas(grupos) {
     `<section class="laminas"><h4>${g.grupo}</h4><div class="laminas-rejilla">${g.laminas.map(lamina).join("")}</div></section>`).join("");
 }
 
+// Iconos o ilustraciones cuadradas, en rejilla
+function crearIconos(lista) {
+  return `<div class="iconos">${lista.map(i => `<img src="${i.imagen}" alt="${i.titulo}" loading="lazy">`).join("")}</div>`;
+}
+
 // Ficha del proyecto
 const ficha = document.getElementById("ficha");
 
@@ -141,6 +147,7 @@ function abrirFicha(p) {
   document.getElementById("ficha-herr").textContent = p.herramientas;
   document.getElementById("ficha-galeria").innerHTML =
     (p.imagenes || []).map(src => `<img src="${src}" alt="" loading="lazy">`).join("")
+    + ((p.iconos || []).length ? crearIconos(p.iconos) : "")
     + crearComparaciones(p.comparaciones || [])
     + crearCapturas(p.capturas || [])
     + crearEmails(p.emails || [])
