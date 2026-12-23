@@ -25,19 +25,41 @@
                 [{ titulo: "Inicio", antes: "ruta.jpg", despues: "ruta.jpg" }]
    - pantallas: (opcional) pantallas de móvil:
                 [{ imagen: "ruta.jpg", titulo: "Inicio" }]
+   - capturas:  (opcional) pantallas de ordenador, por grupos y de dos en dos.
+                Con ancha: true ocupa todo el ancho. Al pulsar una se abre
+                en grande:
+                [{ grupo: "Pantallas", pantallas: [
+                  { imagen: "ruta.jpg", titulo: "Inicio", ancha: true }
+                ] }]
    ========================================================= */
 
 const PROYECTOS = [
   {
-    titulo: "Plataforma educativa digital",
+    titulo: "Plataforma Casiopea",
     categoria: "uxui",
-    resumen: "Diseño de interfaz para una plataforma de contenidos educativos.",
-    descripcion: "Texto de ejemplo: cuenta en 2-3 frases qué era el proyecto, cuál era el reto y qué conseguiste.",
-    rol: "Diseño UX/UI, prototipado y maquetación frontend.",
-    herramientas: "Figma, HTML, CSS, JavaScript",
-    portada: "",
+    resumen: "Diseño de las páginas, los iconos y el logotipo.",
+    descripcion: "Casiopea es la plataforma de Polygon Education para trabajar la comunicación y la Lengua de 1.º a 3.º de Primaria, con espacios para el alumnado, el profesorado y las familias. Todas las secciones comparten cabecera, iconos y tipografía, y cada curso y cada secuencia se reconocen por su color. En la zona de juegos, un paisaje con casitas lleva a cada juego.",
+    rol: "Diseño de todas las páginas, los iconos y el logotipo. Personajes: Natalia Soria.",
+    herramientas: "Illustrator, Photoshop",
+    portada: "img/proyectos/plataforma-casiopea/tarjeta.jpg",
+    soloPaginas: true,
     video: "",
-    imagenes: []
+    imagenes: [
+      "img/proyectos/plataforma-casiopea/principal.jpg"
+    ],
+    capturas: [
+      { grupo: "Menú principal", pantallas: [
+        { imagen: "img/proyectos/plataforma-casiopea/menu.jpg", titulo: "Proyectos por curso", ancha: true }
+      ] },
+      { grupo: "Juegos educativos", pantallas: [
+        { imagen: "img/proyectos/plataforma-casiopea/juegos-mapa.jpg", titulo: "Mapa de juegos", ancha: true },
+        { imagen: "img/proyectos/plataforma-casiopea/juegos-recorrido.jpg", titulo: "Recorrido del juego «Qué sucedería si...»", ancha: true }
+      ] },
+      { grupo: "Otras pantallas", pantallas: [
+        { imagen: "img/proyectos/plataforma-casiopea/proyecto.jpg", titulo: "Recorrido de un proyecto" },
+        { imagen: "img/proyectos/plataforma-casiopea/leer-y-escribir.jpg", titulo: "Leer y escribir" }
+      ] }
+    ]
   },
   {
     titulo: "Atlas de Danzas de Navarra",
