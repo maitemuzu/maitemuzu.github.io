@@ -77,7 +77,7 @@ const PROYECTOS = [
     resumen: "Rediseño del mapa interactivo de la red de abastecimiento.",
     descripcion: "Rediseño del mapa interactivo de la red de abastecimiento de agua para la Mancomunidad de la Comarca de Pamplona, instalado en el depósito de aguas de Mendillorri. Se puede consultar en euskera y en castellano. Una parte muestra los datos generales y las tres fuentes de agua, cada una con su color. La otra permite elegir una localidad y ver en el mapa por dónde le llega el agua.",
     rol: "Rediseño del mapa y de las pantallas.",
-    herramientas: "Por confirmar",
+    herramientas: "Illustrator",
     portada: "img/proyectos/mapa-agua/tarjeta.jpg",
     soloPaginas: true,
     video: "",
