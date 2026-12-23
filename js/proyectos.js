@@ -73,7 +73,7 @@ const PROYECTOS = [
     categoria: "video",
     resumen: "Vídeos para Instagram y YouTube de Polygon Education.",
     descripcion: "Vídeos para las redes sociales de Polygon Education, en vertical para Instagram y en horizontal para YouTube. Uno cuenta la llegada de El universo de Clin a un aula de Infantil, dos explican paso a paso la suma y la resta con Matemáticas Método Singapur y otro presenta ComunicARTE, el proyecto de Lengua y Literatura.",
-    rol: "Realización audiovisual: diseño, composición, grabación, montaje y selección musical. En algunos vídeos, grabación en el colegio.",
+    rol: "Realización audiovisual: diseño, composición, grabación, montaje y selección musical. Stop motion en los vídeos de matemáticas. En algunos vídeos, grabación en el colegio.",
     herramientas: "Premiere Pro, After Effects",
     portada: "img/proyectos/redes-sociales/tarjeta.jpg",
     video: "",
