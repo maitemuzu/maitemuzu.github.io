@@ -259,11 +259,11 @@ const PROYECTOS = [
     categoria: "interactivos",
     resumen: "Actividades digitales en HTML, CSS y JavaScript.",
     descripcion: "Widgets de Lengua y Literatura de Polygon Education. El alumnado escribe y guarda sus respuestas, dibuja en una pizarra, añade filas, arrastra y clasifica ideas o avanza por pasos. Todos comparten cabecera, botones, tipografía e ilustraciones, y cada tipo de actividad se reconoce por su color.",
-    rol: "Diseño y maquetación de los widgets.",
+    rol: "Programación y maquetación de los widgets.",
     herramientas: "HTML, CSS, JavaScript",
     portada: "img/proyectos/widgets/tarjeta.jpg",
     soloPaginas: true,
-    video: "https://www.youtube-nocookie.com/embed/eMb_rsFJtFk?rel=0",
+    video: "https://www.youtube-nocookie.com/embed/eMb_rsFJtFk?rel=0&end=39",
     imagenes: [],
     capturas: [
       { grupo: "Widgets", pantallas: [
