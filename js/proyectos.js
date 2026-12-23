@@ -58,14 +58,36 @@ const PROYECTOS = [
     imagenes: []
   },
   {
-    titulo: "Vídeo didáctico animado",
+    titulo: "Equipo Casiopea · Lengua de Primaria",
     categoria: "video",
-    resumen: "Animación explicativa para contenidos educativos.",
-    descripcion: "Texto de ejemplo: guion, estilo de animación y para qué se usó.",
-    rol: "Animación, montaje y diseño de personajes.",
-    herramientas: "After Effects, Premiere Pro, Illustrator",
-    portada: "",
+    resumen: "Vídeos animados que presentan proyectos de Lengua.",
+    descripcion: "Tres vídeos animados de Polygon Education para 1.º, 2.º y 3.º de Primaria. Los personajes del Equipo Casiopea plantean un reto y presentan un tipo de texto: las notas, los carteles y la entrevista.",
+    rol: "Realización audiovisual: diseño, composición, ilustración, grabación, montaje y selección musical.",
+    herramientas: "After Effects, Illustrator, Photoshop",
+    portada: "img/proyectos/equipo-casiopea/tarjeta.jpg",
     video: "",
+    videos: [
+      { url: "https://www.youtube-nocookie.com/embed/SW8d4c3vkvM", formato: "horizontal", titulo: "¿Qué le pasa a Inuit? · Las notas, 1.º" },
+      { url: "https://www.youtube-nocookie.com/embed/bzvU0NfwIfk", formato: "horizontal", titulo: "¿Por qué sonríe Vimana? · Los carteles, 2.º" },
+      { url: "https://www.youtube-nocookie.com/embed/jXVdTcIk_Xk", formato: "horizontal", titulo: "¿En qué piensa Yaku? · La entrevista, 3.º" }
+    ],
+    imagenes: []
+  },
+  {
+    titulo: "Booktrailers de ComunicARTE",
+    categoria: "video",
+    resumen: "Vídeos cortos que presentan los proyectos de Lengua.",
+    descripcion: "Cuatro booktrailers de los proyectos de Lengua y Literatura ComunicARTE, de Polygon Education. Cada uno tiene su propio estilo: viñetas para el cómic, pergamino para los juglares, pizarra para contar historias y ondas de sonido para la radio.",
+    rol: "Realización audiovisual: diseño, composición, ilustración, grabación, montaje y selección musical.",
+    herramientas: "After Effects, Illustrator, Photoshop",
+    portada: "img/proyectos/booktrailers-comunicarte/tarjeta.jpg",
+    video: "",
+    videos: [
+      { url: "https://www.youtube-nocookie.com/embed/p8v6JqsWf78", formato: "horizontal", titulo: "¡Vamos a crear un cómic!" },
+      { url: "https://www.youtube-nocookie.com/embed/Whd2L04R0ag", formato: "horizontal", titulo: "¡¡¡Juglares modernos!!!" },
+      { url: "https://www.youtube-nocookie.com/embed/dVoLjC9oGuM", formato: "horizontal", titulo: "¿Te lo imaginas? Entonces, ¡cuéntalo!" },
+      { url: "https://www.youtube-nocookie.com/embed/QRVKlDxcRAw", formato: "horizontal", titulo: "¡Súbete a la radio!" }
+    ],
     imagenes: []
   },
   {
