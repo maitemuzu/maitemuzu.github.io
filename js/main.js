@@ -69,6 +69,24 @@ function crearVideos(p) {
   return `<div class="ficha-videos">${videos.join("")}</div>`;
 }
 
+// Antes y después de un rediseño
+function crearComparaciones(lista) {
+  const lado = (src, nombre, titulo) =>
+    `<figure class="lado-${nombre === "Antes" ? "antes" : "despues"}"><figcaption>${nombre}</figcaption><img src="${src}" alt="${titulo}: ${nombre.toLowerCase()} del rediseño" loading="lazy"></figure>`;
+  return lista.map(c => `
+    <section class="comparacion">
+      <h4>${c.titulo}</h4>
+      <div class="comparacion-lados">${lado(c.antes, "Antes", c.titulo)}${lado(c.despues, "Después", c.titulo)}</div>
+    </section>`).join("");
+}
+
+// Pantallas de la versión móvil
+function crearPantallas(lista) {
+  const pantallas = lista.map(m =>
+    `<figure><img src="${m.imagen}" alt="Versión móvil: ${m.titulo}" loading="lazy"><figcaption>${m.titulo}</figcaption></figure>`);
+  return `<section class="pantallas"><h4>Versión móvil</h4><div class="pantallas-fila">${pantallas.join("")}</div></section>`;
+}
+
 // Ficha del proyecto
 const ficha = document.getElementById("ficha");
 
@@ -94,7 +112,9 @@ function abrirFicha(p) {
   document.getElementById("ficha-rol").textContent = p.rol;
   document.getElementById("ficha-herr").textContent = p.herramientas;
   document.getElementById("ficha-galeria").innerHTML =
-    (p.imagenes || []).map(src => `<img src="${src}" alt="" loading="lazy">`).join("");
+    (p.imagenes || []).map(src => `<img src="${src}" alt="" loading="lazy">`).join("")
+    + crearComparaciones(p.comparaciones || [])
+    + ((p.pantallas || []).length ? crearPantallas(p.pantallas) : "");
   ficha.showModal();
 }
 

@@ -21,6 +21,10 @@
    - imagenes:  lista de imágenes extra para la ficha (puede estar vacía).
    - soloPaginas: true (opcional) la portada sale solo en la tarjeta y la
                 ficha enseña directamente las imágenes.
+   - comparaciones: (opcional) antes y después de un rediseño:
+                [{ titulo: "Inicio", antes: "ruta.jpg", despues: "ruta.jpg" }]
+   - pantallas: (opcional) pantallas de móvil:
+                [{ imagen: "ruta.jpg", titulo: "Inicio" }]
    ========================================================= */
 
 const PROYECTOS = [
@@ -36,15 +40,30 @@ const PROYECTOS = [
     imagenes: []
   },
   {
-    titulo: "Rediseño web corporativo",
+    titulo: "Atlas de Danzas de Navarra",
     categoria: "uxui",
-    resumen: "Rediseño completo de una web: estructura, usabilidad e imagen.",
-    descripcion: "Texto de ejemplo: qué estaba mal en la web anterior y qué mejoraste.",
-    rol: "Diseño y rediseño web, maquetación.",
-    herramientas: "Figma, WordPress, HTML, CSS",
-    portada: "",
+    resumen: "Rediseño de la web, en escritorio y móvil, y nuevo logotipo.",
+    descripcion: "Rediseño de Nafarroako Dantzen Atlasa, la web de Ortzadar Euskal Folklore Elkartea que recoge las danzas tradicionales de Navarra. El objetivo era hacerla más limpia y homogénea: todas las páginas comparten cabecera, color y tipografía, y en el móvil la información de cada danza se ordena en apartados que se abren y se cierran. El nuevo diseño todavía no está en línea.",
+    rol: "Diseño de la web, de la versión móvil y del nuevo logotipo.",
+    herramientas: "Figma, Illustrator",
+    portada: "img/proyectos/dantzatlas/tarjeta.jpg",
+    soloPaginas: true,
     video: "",
-    imagenes: []
+    imagenes: [
+      "img/proyectos/dantzatlas/principal.jpg"
+    ],
+    comparaciones: [
+      { titulo: "Inicio", antes: "img/proyectos/dantzatlas/inicio-antes.jpg", despues: "img/proyectos/dantzatlas/inicio-despues.jpg" },
+      { titulo: "Buscador de danzas", antes: "img/proyectos/dantzatlas/buscador-antes.jpg", despues: "img/proyectos/dantzatlas/buscador-despues.jpg" },
+      { titulo: "Página de una danza", antes: "img/proyectos/dantzatlas/danza-antes.jpg", despues: "img/proyectos/dantzatlas/danza-despues.jpg" },
+      { titulo: "Logotipo", antes: "img/proyectos/dantzatlas/logo-antes.jpg", despues: "img/proyectos/dantzatlas/logo-despues.jpg" }
+    ],
+    pantallas: [
+      { imagen: "img/proyectos/dantzatlas/movil-inicio.jpg", titulo: "Inicio" },
+      { imagen: "img/proyectos/dantzatlas/movil-buscador.jpg", titulo: "Buscador" },
+      { imagen: "img/proyectos/dantzatlas/movil-mapa.jpg", titulo: "Mapa" },
+      { imagen: "img/proyectos/dantzatlas/movil-danza.jpg", titulo: "Página de una danza" }
+    ]
   },
   {
     titulo: "Identidad visual para marca",
