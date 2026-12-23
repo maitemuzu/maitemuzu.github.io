@@ -3,7 +3,8 @@
    Aquí es donde añades, quitas o cambias proyectos.
    Copia un bloque { ... }, cambia los textos y guarda.
 
-   - categoria: "uxui" | "marca" | "video" | "editorial" | "interactivos"
+   - categoria: "uxui" | "marca" | "video" | "editorial"
+                | "ilustracion" | "interactivos"
    - portada:   ruta de la imagen, p. ej. "img/proyectos/mi-proyecto.jpg"
                 (o un .gif / .mp4 corto en bucle). Si la dejas vacía ("")
                 sale un recuadro de color de ejemplo.
@@ -31,6 +32,19 @@
                 [{ grupo: "Pantallas", pantallas: [
                   { imagen: "ruta.jpg", titulo: "Inicio", ancha: true }
                 ] }]
+   - emails:    (opcional) cada email en sus dos versiones, una al lado
+                de la otra. Al pulsar una se abre en grande:
+                [{ titulo: "Nombre", escritorio: "ruta.jpg", movil: "ruta.jpg" }]
+   - laminas:   (opcional) láminas de una identidad visual, por grupos y de dos
+                en dos. Con ancha: true ocupa todo el ancho:
+                [{ grupo: "Color", laminas: [
+                  { imagen: "ruta.jpg", titulo: "Paleta", ancha: true }
+                ] }]
+   - iconos:    (opcional) iconos o ilustraciones cuadradas, en rejilla:
+                [{ imagen: "ruta.jpg", titulo: "Qué se ve" }]
+   - pagina:    (opcional) el proyecto tiene su propia página, p. ej.
+                "proyectos/dantzatlas.html". La tarjeta lleva directamente
+                a ella y no hacen falta descripcion, rol ni herramientas.
    ========================================================= */
 
 const PROYECTOS = [
@@ -103,38 +117,76 @@ const PROYECTOS = [
     titulo: "Atlas de Danzas de Navarra",
     categoria: "uxui",
     resumen: "Rediseño de la web, en escritorio y móvil, y nuevo logotipo.",
-    descripcion: "Rediseño de Nafarroako Dantzen Atlasa, la web de Ortzadar Euskal Folklore Elkartea que recoge las danzas tradicionales de Navarra. El objetivo era hacerla más limpia y homogénea: todas las páginas comparten cabecera, color y tipografía, y en el móvil la información de cada danza se ordena en apartados que se abren y se cierran. El nuevo diseño todavía no está en línea.",
-    rol: "Diseño de la web, de la versión móvil y del nuevo logotipo.",
-    herramientas: "Figma, Illustrator",
     portada: "img/proyectos/dantzatlas/tarjeta.jpg",
+    pagina: "proyectos/dantzatlas.html"
+  },
+  {
+    titulo: "El agua en la comarca de Pamplona",
+    categoria: "interactivos",
+    resumen: "Rediseño del mapa interactivo de la red de abastecimiento.",
+    descripcion: "Rediseño del mapa interactivo de la red de abastecimiento de agua para la Mancomunidad de la Comarca de Pamplona, instalado en el depósito de aguas de Mendillorri. Se puede consultar en euskera y en castellano. Una parte muestra los datos generales y las tres fuentes de agua, cada una con su color. La otra permite elegir una localidad y ver en el mapa por dónde le llega el agua.",
+    rol: "Rediseño del mapa y de las pantallas.",
+    herramientas: "Illustrator",
+    portada: "img/proyectos/mapa-agua/tarjeta.jpg",
     soloPaginas: true,
     video: "",
+    // Las fotos de la instalación en Mendillorri irán en esta lista, debajo del montaje
     imagenes: [
-      "img/proyectos/dantzatlas/principal.jpg"
+      "img/proyectos/mapa-agua/montaje.jpg"
     ],
-    comparaciones: [
-      { titulo: "Inicio", antes: "img/proyectos/dantzatlas/inicio-antes.jpg", despues: "img/proyectos/dantzatlas/inicio-despues.jpg" },
-      { titulo: "Buscador de danzas", antes: "img/proyectos/dantzatlas/buscador-antes.jpg", despues: "img/proyectos/dantzatlas/buscador-despues.jpg" },
-      { titulo: "Página de una danza", antes: "img/proyectos/dantzatlas/danza-antes.jpg", despues: "img/proyectos/dantzatlas/danza-despues.jpg" },
-      { titulo: "Logotipo", antes: "img/proyectos/dantzatlas/logo-antes.jpg", despues: "img/proyectos/dantzatlas/logo-despues.jpg" }
-    ],
-    pantallas: [
-      { imagen: "img/proyectos/dantzatlas/movil-inicio.jpg", titulo: "Inicio" },
-      { imagen: "img/proyectos/dantzatlas/movil-buscador.jpg", titulo: "Buscador" },
-      { imagen: "img/proyectos/dantzatlas/movil-mapa.jpg", titulo: "Mapa" },
-      { imagen: "img/proyectos/dantzatlas/movil-danza.jpg", titulo: "Página de una danza" }
+    capturas: [
+      { grupo: "Pantallas", pantallas: [
+        { imagen: "img/proyectos/mapa-agua/red.jpg", titulo: "Red de abastecimiento", ancha: true },
+        { imagen: "img/proyectos/mapa-agua/inicio.jpg", titulo: "Inicio y elección de idioma" },
+        { imagen: "img/proyectos/mapa-agua/fuentes.jpg", titulo: "Las tres fuentes de agua" },
+        { imagen: "img/proyectos/mapa-agua/recorrido.jpg", titulo: "Detalle: recorrido del agua hasta Cordovilla" },
+        { imagen: "img/proyectos/mapa-agua/barrios.jpg", titulo: "Detalle: barrios de Pamplona" }
+      ] }
     ]
   },
   {
-    titulo: "Identidad visual para marca",
+    titulo: "Identidad visual de Dantzatlas",
     categoria: "marca",
-    resumen: "Logotipo, paleta, tipografía y aplicaciones de marca.",
-    descripcion: "Texto de ejemplo: para quién era la marca y qué querías transmitir.",
-    rol: "Diseño de logotipo e identidad visual.",
-    herramientas: "Illustrator, Photoshop",
-    portada: "",
+    resumen: "Logotipo nuevo y propuesta de identidad visual.",
+    descripcion: "Dantzatlas es el atlas de danzas de Navarra de Ortzadar Euskal Folklore Elkartea. En el nuevo logotipo el nombre pasa a ser una sola palabra y la zapatilla sigue presente, ahora unida con sus cintas a la «a» central, en rojo. A partir de él, esta propuesta de identidad reúne las versiones del logotipo, los colores, la tipografía y un recurso gráfico: el trazo de la cinta. Las aplicaciones son ejemplos propuestos.",
+    rol: "Diseño del logotipo y de la identidad visual.",
+    herramientas: "Illustrator",
+    portada: "img/proyectos/identidad-dantzatlas/tarjeta.jpg",
+    soloPaginas: true,
     video: "",
-    imagenes: []
+    imagenes: [
+      "img/proyectos/identidad-dantzatlas/principal.jpg"
+    ],
+    comparaciones: [
+      { titulo: "Logotipo", antes: "img/proyectos/identidad-dantzatlas/logo-antes.jpg", despues: "img/proyectos/identidad-dantzatlas/logo-despues.jpg" }
+    ],
+    laminas: [
+      { grupo: "Versiones", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/version-color.jpg", titulo: "Principal, en color" },
+        { imagen: "img/proyectos/identidad-dantzatlas/version-blanco.jpg", titulo: "En blanco, sobre rojo" },
+        { imagen: "img/proyectos/identidad-dantzatlas/version-negro.jpg", titulo: "A una tinta" },
+        { imagen: "img/proyectos/identidad-dantzatlas/simbolo.jpg", titulo: "Símbolo" }
+      ] },
+      { grupo: "Espacio y tamaño", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/respeto.jpg", titulo: "Espacio libre alrededor: la altura de la «O» de Ortzadar" },
+        { imagen: "img/proyectos/identidad-dantzatlas/minimo.jpg", titulo: "Tamaño mínimo: 140 px o 35 mm de ancho" }
+      ] },
+      { grupo: "Color", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/colores.jpg", titulo: "Rojo #C62828, gris #666666, negro #1D1D1B y gris claro #F6F6F6", ancha: true }
+      ] },
+      { grupo: "Tipografía", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/poppins.jpg", titulo: "Poppins, para títulos, menús y botones" },
+        { imagen: "img/proyectos/identidad-dantzatlas/roboto.jpg", titulo: "Roboto, para textos y datos" }
+      ] },
+      { grupo: "Recurso gráfico", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/cinta.jpg", titulo: "La cinta del logotipo, ampliada y cortada", ancha: true }
+      ] },
+      { grupo: "Aplicaciones propuestas", laminas: [
+        { imagen: "img/proyectos/identidad-dantzatlas/cartel.jpg", titulo: "Carteles", ancha: true },
+        { imagen: "img/proyectos/identidad-dantzatlas/tarjeta-visita.jpg", titulo: "Tarjeta" },
+        { imagen: "img/proyectos/identidad-dantzatlas/perfil.jpg", titulo: "Perfil en redes" }
+      ] }
+    ]
   },
   {
     titulo: "Equipo Casiopea · Lengua de Primaria",
@@ -205,37 +257,78 @@ const PROYECTOS = [
     titulo: "Guía del profesor · 3.º ESO",
     categoria: "editorial",
     resumen: "Páginas interiores de un libro guía de Matemáticas.",
-    descripcion: "Libro guía de Matemáticas para el profesorado de 3.º de ESO. En la imagen, una doble página de la unidad de ecuaciones, con etiquetas de color para cada sección, recuadros de apoyo y gráficas.",
+    descripcion: "Libro guía de Matemáticas para el profesorado de 3.º de ESO. En las imágenes, dos dobles páginas, una de ecuaciones y otra de giros, con etiquetas de color para cada sección, recuadros de apoyo y gráficas.",
     rol: "Maquetación editorial.",
     herramientas: "InDesign",
     portada: "img/proyectos/guia-3eso/tarjeta-libro-abierto.jpg",
     soloPaginas: true,
     video: "",
     imagenes: [
-      "img/proyectos/guia-3eso/libro-abierto.jpg"
+      "img/proyectos/guia-3eso/libro-abierto.jpg",
+      "img/proyectos/guia-3eso/libro-abierto-giros.jpg"
+    ]
+  },
+  {
+    titulo: "Iconos de ComunicARTE",
+    categoria: "ilustracion",
+    resumen: "Animales ilustrados para los proyectos de Lengua.",
+    descripcion: "Selección de iconos ilustrados para ComunicARTE, los proyectos de Lengua y Literatura de Polygon Education. Cada animal lleva algo que le da carácter: una cámara, un megáfono, una corona, un rotulador o un sombrero. Los fondos rojos o claros y el símbolo de puntos los unen como serie.",
+    rol: "Diseño e ilustración de los iconos.",
+    herramientas: "Illustrator, Photoshop",
+    portada: "img/proyectos/iconos-comunicarte/tarjeta.jpg",
+    soloPaginas: true,
+    video: "",
+    imagenes: [],
+    iconos: [
+      { imagen: "img/proyectos/iconos-comunicarte/perro-camara.jpg", titulo: "Perro con gafas de sol y cámara de fotos" },
+      { imagen: "img/proyectos/iconos-comunicarte/guacamayo.jpg", titulo: "Guacamayo con megáfono" },
+      { imagen: "img/proyectos/iconos-comunicarte/toro.jpg", titulo: "Toro con corona" },
+      { imagen: "img/proyectos/iconos-comunicarte/cacatua.jpg", titulo: "Cacatúa negra con rotulador" },
+      { imagen: "img/proyectos/iconos-comunicarte/camaleon-luna.jpg", titulo: "Camaleón con cámara mirando a la luna" },
+      { imagen: "img/proyectos/iconos-comunicarte/loro-telon.jpg", titulo: "Loro con sombrero junto a un telón" }
     ]
   },
   {
     titulo: "Widgets interactivos",
     categoria: "interactivos",
-    resumen: "Actividades interactivas para alumnado.",
-    descripcion: "Texto de ejemplo: tipos de actividades y cómo funcionan.",
-    rol: "Diseño de interacción y desarrollo frontend.",
-    herramientas: "HTML, CSS, JavaScript, Hype",
-    portada: "",
-    video: "",
-    imagenes: []
+    resumen: "Actividades digitales en HTML, CSS y JavaScript.",
+    descripcion: "Widgets de Lengua y Literatura de Polygon Education. El alumnado escribe y guarda sus respuestas, dibuja en una pizarra, añade filas, arrastra y clasifica ideas o avanza por pasos. Todos comparten cabecera, botones, tipografía e ilustraciones, y cada tipo de actividad se reconoce por su color.",
+    rol: "Diseño y maquetación de los widgets.",
+    herramientas: "HTML, CSS, JavaScript",
+    portada: "img/proyectos/widgets/tarjeta.jpg",
+    soloPaginas: true,
+    video: "https://www.youtube-nocookie.com/embed/eMb_rsFJtFk?rel=0",
+    imagenes: [],
+    capturas: [
+      { grupo: "Widgets", pantallas: [
+        { imagen: "img/proyectos/widgets/pizarra.jpg", titulo: "Pizarra para dibujar un esquema" },
+        { imagen: "img/proyectos/widgets/clasificar.jpg", titulo: "Arrastrar y clasificar" },
+        { imagen: "img/proyectos/widgets/se-descubro-aprendo.jpg", titulo: "Sé, descubro, aprendo" },
+        { imagen: "img/proyectos/widgets/comprension-lectora.jpg", titulo: "Comprensión lectora" },
+        { imagen: "img/proyectos/widgets/biblioteca-nacional.jpg", titulo: "La Biblioteca Nacional" },
+        { imagen: "img/proyectos/widgets/puerta-de-alcala.jpg", titulo: "La Puerta de Alcalá" }
+      ] }
+    ]
   },
   {
     titulo: "Emails responsive",
     categoria: "uxui",
-    resumen: "Diseño y desarrollo de newsletters adaptables.",
-    descripcion: "Texto de ejemplo: para quién, frecuencia y qué cuidaste.",
-    rol: "Diseño y maquetación de emails.",
-    herramientas: "MJML, Figma",
-    portada: "",
+    resumen: "Emails que se adaptan al ordenador y al móvil.",
+    descripcion: "Emails de Polygon Education para centros educativos: uno presenta la editorial y otro anuncia una formación para docentes de Infantil. En el móvil, el texto y las imágenes se ajustan al ancho de la pantalla y las columnas pasan a leerse una debajo de otra.",
+    rol: "Diseño y maquetación.",
+    herramientas: "MJML",
+    portada: "img/proyectos/emails-responsive/tarjeta.jpg",
+    soloPaginas: true,
     video: "",
-    imagenes: []
+    imagenes: [],
+    emails: [
+      { titulo: "Presentación de la editorial",
+        escritorio: "img/proyectos/emails-responsive/presentacion-escritorio.jpg",
+        movil: "img/proyectos/emails-responsive/presentacion-movil.jpg" },
+      { titulo: "Formación en Método Singapur para Infantil",
+        escritorio: "img/proyectos/emails-responsive/infantil-escritorio.jpg",
+        movil: "img/proyectos/emails-responsive/infantil-movil.jpg" }
+    ]
   }
 ];
 

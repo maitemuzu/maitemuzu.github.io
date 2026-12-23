@@ -5,6 +5,7 @@ const NOMBRES_CATEGORIA = {
   marca: "Marca e identidad",
   video: "Vídeo y animación",
   editorial: "Editorial",
+  ilustracion: "Ilustración",
   interactivos: "Interactivos",
   lab: "Laboratorio"
 };
@@ -12,7 +13,7 @@ const NOMBRES_CATEGORIA = {
 // Tarjeta de un proyecto
 function crearTarjeta(p, indice, lista) {
   const cat = p.categoria || "lab";
-  const tarjeta = document.createElement("button");
+  const tarjeta = document.createElement(p.pagina ? "a" : "button");
   tarjeta.className = "tarjeta";
   tarjeta.dataset.categoria = cat;
   tarjeta.setAttribute("aria-label", "Ver proyecto: " + p.titulo);
@@ -33,7 +34,8 @@ function crearTarjeta(p, indice, lista) {
       <h3>${p.titulo}</h3>
       <p>${p.resumen}</p>
     </div>`;
-  tarjeta.addEventListener("click", () => abrirFicha(lista[indice]));
+  if (p.pagina) tarjeta.href = p.pagina; // proyecto con página propia
+  else tarjeta.addEventListener("click", () => abrirFicha(lista[indice]));
   return tarjeta;
 }
 
@@ -95,6 +97,30 @@ function crearCapturas(grupos) {
     `<section class="capturas"><h4>${g.grupo}</h4><div class="capturas-rejilla">${g.pantallas.map(captura).join("")}</div></section>`).join("");
 }
 
+// Emails: versión de ordenador y de móvil, una al lado de la otra
+function crearEmails(lista) {
+  const version = (src, nombre, titulo) =>
+    `<figure><figcaption>${nombre}</figcaption><a href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${titulo}: versión de ${nombre.toLowerCase()}" loading="lazy"></a></figure>`;
+  return lista.map(e => `
+    <section class="email">
+      <h4>${e.titulo}</h4>
+      <div class="email-versiones">${version(e.escritorio, "Ordenador", e.titulo)}${version(e.movil, "Móvil", e.titulo)}</div>
+    </section>`).join("");
+}
+
+// Láminas de una identidad visual, por grupos
+function crearLaminas(grupos) {
+  const lamina = l =>
+    `<figure${l.ancha ? ' class="ancha"' : ""}><img src="${l.imagen}" alt="" loading="lazy"><figcaption>${l.titulo}</figcaption></figure>`;
+  return grupos.map(g =>
+    `<section class="laminas"><h4>${g.grupo}</h4><div class="laminas-rejilla">${g.laminas.map(lamina).join("")}</div></section>`).join("");
+}
+
+// Iconos o ilustraciones cuadradas, en rejilla
+function crearIconos(lista) {
+  return `<div class="iconos">${lista.map(i => `<img src="${i.imagen}" alt="${i.titulo}" loading="lazy">`).join("")}</div>`;
+}
+
 // Ficha del proyecto
 const ficha = document.getElementById("ficha");
 
@@ -121,8 +147,11 @@ function abrirFicha(p) {
   document.getElementById("ficha-herr").textContent = p.herramientas;
   document.getElementById("ficha-galeria").innerHTML =
     (p.imagenes || []).map(src => `<img src="${src}" alt="" loading="lazy">`).join("")
+    + ((p.iconos || []).length ? crearIconos(p.iconos) : "")
     + crearComparaciones(p.comparaciones || [])
     + crearCapturas(p.capturas || [])
+    + crearEmails(p.emails || [])
+    + crearLaminas(p.laminas || [])
     + ((p.pantallas || []).length ? crearPantallas(p.pantallas) : "");
   ficha.showModal();
 }

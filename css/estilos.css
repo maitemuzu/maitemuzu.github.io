@@ -126,7 +126,7 @@ h1, h2, h3 { line-height: 1.2; color: var(--morado); }
 .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.75rem; }
 .tarjeta {
   font: inherit; text-align: left; cursor: pointer; border: 0; background: none;
-  display: flex; flex-direction: column; color: var(--texto);
+  display: flex; flex-direction: column; color: var(--texto); text-decoration: none;
 }
 .tarjeta[hidden] { display: none; }
 .tarjeta-portada {
@@ -156,6 +156,7 @@ h1, h2, h3 { line-height: 1.2; color: var(--morado); }
 .hueco-marca { background: linear-gradient(135deg, #F99132, #F6B26B); }
 .hueco-video { background: linear-gradient(135deg, #2E1F43, #F99132); }
 .hueco-editorial { background: linear-gradient(135deg, #8E79AE, #CFC4DD); }
+.hueco-ilustracion { background: linear-gradient(135deg, #6B5290, #F99132); }
 .hueco-interactivos { background: linear-gradient(135deg, #E5761A, #462F64); }
 .hueco-lab { background: repeating-linear-gradient(45deg, #3A2853 0 12px, #462F64 12px 24px); }
 
@@ -245,6 +246,9 @@ h1, h2, h3 { line-height: 1.2; color: var(--morado); }
 .comparacion figcaption { padding: .4em .9em; font-size: .85rem; font-weight: 600; color: var(--blanco); background: var(--morado-claro); }
 .comparacion .lado-despues figcaption { color: var(--morado); background: var(--naranja); }
 .comparacion img { border: 1px solid #DDD6E5; border-top: 0; }
+/* Iconos: tres por fila; dos en móvil */
+.iconos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.iconos img { aspect-ratio: 1; object-fit: cover; }
 /* Pantallas de ordenador */
 .capturas { margin-top: 1.5rem; }
 .capturas-rejilla { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 1.25rem; }
@@ -252,6 +256,18 @@ h1, h2, h3 { line-height: 1.2; color: var(--morado); }
 .capturas a { display: block; border: 1px solid #DDD6E5; border-top: 10px solid var(--morado); }
 .capturas a:hover, .capturas a:focus-visible { border-color: var(--naranja); }
 .capturas figcaption { margin-top: .5rem; font-size: .85rem; font-weight: 500; color: var(--morado); }
+/* Emails: ordenador y móvil a la misma escala (650 y 320 px de ancho) */
+.email { margin-top: 1.5rem; }
+.email-versiones { display: grid; grid-template-columns: 65fr 32fr; gap: 1.25rem; align-items: start; padding: 1.5rem; background: var(--gris); }
+.email figcaption { margin-bottom: .5rem; font-size: .85rem; font-weight: 500; color: var(--morado); }
+.email a { display: block; border: 1px solid #DDD6E5; border-top: 10px solid var(--morado); }
+.email a:hover, .email a:focus-visible { border-color: var(--naranja); }
+.email img { display: block; }
+/* Láminas de una identidad visual */
+.laminas { margin-top: 1.5rem; }
+.laminas-rejilla { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 1.25rem; }
+.laminas .ancha { grid-column: 1 / -1; }
+.laminas figcaption { margin-top: .5rem; font-size: .85rem; font-weight: 500; color: var(--morado); }
 /* Pantallas de móvil */
 .pantallas-fila { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; align-items: start; padding: 1.5rem; background: var(--gris); }
 .pantallas figcaption { margin-top: .5rem; font-size: .85rem; font-weight: 500; color: var(--morado); }
@@ -272,7 +288,10 @@ h1, h2, h3 { line-height: 1.2; color: var(--morado); }
   .rejilla { grid-template-columns: 1fr; }
   .hero-reel::before { inset: -10px 10px 10px -10px; }
   .sobre-foto::after { inset: 14px -14px -14px 14px; }
-  .comparacion-lados, .capturas-rejilla { grid-template-columns: 1fr; }
+  .email-versiones { grid-template-columns: 1fr; padding: 1rem; }
+  .email-versiones figure:last-child { width: 100%; max-width: 320px; margin: 0 auto; }
+  .comparacion-lados, .capturas-rejilla, .laminas-rejilla { grid-template-columns: 1fr; }
+  .iconos { grid-template-columns: 1fr 1fr; }
   .pantallas-fila { grid-template-columns: 1fr 1fr; padding: 1rem; gap: 1rem; }
 }
 
