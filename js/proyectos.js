@@ -77,6 +77,30 @@ const PROYECTOS = [
     pagina: "proyectos/dantzatlas.html"
   },
   {
+    titulo: "El agua en la comarca de Pamplona",
+    categoria: "interactivos",
+    resumen: "Rediseño del mapa interactivo de la red de abastecimiento.",
+    descripcion: "Rediseño del mapa interactivo de la red de abastecimiento de agua para la Mancomunidad de la Comarca de Pamplona, instalado en el depósito de aguas de Mendillorri. Se puede consultar en euskera y en castellano. Una parte muestra los datos generales y las tres fuentes de agua, cada una con su color. La otra permite elegir una localidad y ver en el mapa por dónde le llega el agua.",
+    rol: "Rediseño del mapa y de las pantallas.",
+    herramientas: "Illustrator",
+    portada: "img/proyectos/mapa-agua/tarjeta.jpg",
+    soloPaginas: true,
+    video: "",
+    // Las fotos de la instalación en Mendillorri irán en esta lista, debajo del montaje
+    imagenes: [
+      "img/proyectos/mapa-agua/montaje.jpg"
+    ],
+    capturas: [
+      { grupo: "Pantallas", pantallas: [
+        { imagen: "img/proyectos/mapa-agua/red.jpg", titulo: "Red de abastecimiento", ancha: true },
+        { imagen: "img/proyectos/mapa-agua/inicio.jpg", titulo: "Inicio y elección de idioma" },
+        { imagen: "img/proyectos/mapa-agua/fuentes.jpg", titulo: "Las tres fuentes de agua" },
+        { imagen: "img/proyectos/mapa-agua/recorrido.jpg", titulo: "Detalle: recorrido del agua hasta Cordovilla" },
+        { imagen: "img/proyectos/mapa-agua/barrios.jpg", titulo: "Detalle: barrios de Pamplona" }
+      ] }
+    ]
+  },
+  {
     titulo: "Identidad visual de Dantzatlas",
     categoria: "marca",
     resumen: "Logotipo nuevo y propuesta de identidad visual.",
