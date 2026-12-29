@@ -184,6 +184,20 @@ const PROYECTOS = [
     ]
   },
   {
+    titulo: "Logotipo de MUvolt",
+    categoria: "marca",
+    resumen: "Logotipo para MUvolt, soluciones eléctricas.",
+    descripcion: "Logotipo de MUvolt, soluciones eléctricas. El nombre se lee en dos partes por el color, «MU» en oscuro y «volt» en rojo, con letras de trazo irregular. A la derecha, el dibujo reúne los símbolos de la corriente alterna, una onda, y de la corriente continua, una línea entera sobre otra discontinua.",
+    rol: "Diseño del logotipo.",
+    herramientas: "Illustrator",
+    portada: "img/proyectos/logo-muvolt/tarjeta.jpg",
+    soloPaginas: true,
+    video: "",
+    imagenes: [
+      "img/proyectos/logo-muvolt/logo.jpg"
+    ]
+  },
+  {
     titulo: "Equipo Casiopea · Lengua de Primaria",
     categoria: "video",
     resumen: "Vídeos animados que presentan proyectos de Lengua.",
