@@ -155,6 +155,20 @@ const PROYECTOS = [
     ]
   },
   {
+    titulo: "Tarjetas de La Cámara de Pandora",
+    categoria: "marca",
+    resumen: "Tarjetas de visita para un fotógrafo profesional.",
+    descripcion: "Tarjetas de visita de La Cámara de Pandora, fotografía profesional. Una cara lleva el logotipo sobre blanco. La otra, en verde, reúne los datos de contacto como si se vieran por el visor de una cámara: esquinas de encuadre y, debajo, una franja con la velocidad, el diafragma, la exposición, la ISO y la batería.",
+    rol: "Diseño de las tarjetas.",
+    herramientas: "Por confirmar",
+    portada: "img/proyectos/camara-de-pandora/tarjeta.jpg",
+    soloPaginas: true,
+    video: "",
+    imagenes: [
+      "img/proyectos/camara-de-pandora/tarjetas.jpg"
+    ]
+  },
+  {
     titulo: "Equipo Casiopea · Lengua de Primaria",
     categoria: "video",
     resumen: "Vídeos animados que presentan proyectos de Lengua.",
