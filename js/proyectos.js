@@ -240,7 +240,7 @@ const PROYECTOS = [
     resumen: "Diseño de portada y contraportada de un libro de relatos.",
     descripcion: "Portada y contraportada para Ese espacio indefinido, un libro de relatos de Maia Losch. En la portada, la imagen de un mismo interior se repite en mosaico y cambia de color, y el título va en una etiqueta clara con el borde punteado. La contraportada, en azul oscuro y sin imágenes, deja todo el espacio al texto.",
     rol: "Diseño de la portada y la contraportada.",
-    herramientas: "Por confirmar",
+    herramientas: "", // vacío: la ficha no enseña esta línea
     portada: "img/proyectos/ese-espacio-indefinido/tarjeta.jpg",
     soloPaginas: true,
     video: "",
