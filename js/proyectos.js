@@ -160,7 +160,7 @@ const PROYECTOS = [
     resumen: "Logotipo, tarjetas de visita y felicitación navideña.",
     descripcion: "Logotipo, tarjetas de visita y felicitación navideña para Marian Salaverría, dedicada a la gestión del talento. En las tarjetas, la figura del logotipo se amplía y se recorta en gris en las dos caras, una oscura y otra clara. En la felicitación, esa figura adorna un árbol hecho con trazos en espiral y, en rojo, lo corona. Los datos de contacto están desenfocados.",
     rol: "Diseño del logotipo, las tarjetas de visita y la felicitación.",
-    herramientas: "Por confirmar",
+    herramientas: "",
     portada: "img/proyectos/marian-salaverria/tarjeta.jpg",
     soloPaginas: true,
     video: "",
