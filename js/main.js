@@ -136,7 +136,9 @@ function abrirFicha(p) {
   document.getElementById("ficha-titulo").textContent = p.titulo;
   document.getElementById("ficha-desc").textContent = p.descripcion;
   document.getElementById("ficha-rol").textContent = p.rol;
-  document.getElementById("ficha-herr").textContent = p.herramientas;
+  const herr = document.getElementById("ficha-herr");
+  herr.textContent = p.herramientas;
+  herr.hidden = herr.previousElementSibling.hidden = !p.herramientas; // sin herramientas, no sale la línea
   document.getElementById("ficha-galeria").innerHTML =
     (p.imagenes || []).map(src => `<img src="${src}" alt="" loading="lazy">`).join("")
     + ((p.iconos || []).length ? crearIconos(p.iconos) : "")
