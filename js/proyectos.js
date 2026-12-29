@@ -170,6 +170,20 @@ const PROYECTOS = [
     ]
   },
   {
+    titulo: "Tarjetas de La Cámara de Pandora",
+    categoria: "marca",
+    resumen: "Tarjetas de visita para un fotógrafo profesional.",
+    descripcion: "Tarjetas de visita de La Cámara de Pandora, fotografía profesional. Una cara lleva el logotipo sobre blanco. La otra, en verde, reúne los datos de contacto como si se vieran por el visor de una cámara: esquinas de encuadre y, debajo, una franja con la velocidad, el diafragma, la exposición, la ISO y la batería.",
+    rol: "Diseño de las tarjetas.",
+    herramientas: "",
+    portada: "img/proyectos/camara-de-pandora/tarjeta.jpg",
+    soloPaginas: true,
+    video: "",
+    imagenes: [
+      "img/proyectos/camara-de-pandora/tarjetas.jpg"
+    ]
+  },
+  {
     titulo: "Equipo Casiopea · Lengua de Primaria",
     categoria: "video",
     resumen: "Vídeos animados que presentan proyectos de Lengua.",
@@ -247,6 +261,20 @@ const PROYECTOS = [
     imagenes: [
       "img/proyectos/guia-3eso/libro-abierto.jpg",
       "img/proyectos/guia-3eso/libro-abierto-giros.jpg"
+    ]
+  },
+  {
+    titulo: "Ese espacio indefinido",
+    categoria: "editorial",
+    resumen: "Diseño de portada y contraportada de un libro de relatos.",
+    descripcion: "Portada y contraportada para Ese espacio indefinido, un libro de relatos de Maia Losch. En la portada, la imagen de un mismo interior se repite en mosaico y cambia de color, y el título va en una etiqueta clara con el borde punteado. La contraportada, en azul oscuro y sin imágenes, deja todo el espacio al texto.",
+    rol: "Diseño de la portada y la contraportada.",
+    herramientas: "", // vacío: la ficha no enseña esta línea
+    portada: "img/proyectos/ese-espacio-indefinido/tarjeta.jpg",
+    soloPaginas: true,
+    video: "",
+    imagenes: [
+      "img/proyectos/ese-espacio-indefinido/montaje.jpg"
     ]
   },
   {
